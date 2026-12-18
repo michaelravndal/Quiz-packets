@@ -1,0 +1,683 @@
+{
+ "version": 1,
+ "updated": "2026-12-18",
+ "bingo": {
+  "hiphop": "Regulate - Warren G & Nate Dogg\nGin and Juice - Snoop Dogg\nDrop It Like It's Hot - Snoop Dogg & Pharrell Williams\nJesus Walks - Kanye West\nAlright - Kendrick Lamar\nDNA. - Kendrick Lamar\nNot Like Us - Kendrick Lamar\nHot in Herre - Nelly\nDilemma - Nelly & Kelly Rowland\nCrank That (Soulja Boy) - Soulja Boy\nThe Box - Roddy Ricch\nGoosebumps - Travis Scott\nDear Mama - 2Pac\nMo Money Mo Problems - The Notorious B.I.G.",
+  "70": "Dreams - Fleetwood Mac\nTake Me Home, Country Roads - John Denver\nKnockin' on Heaven's Door - Bob Dylan\nLayla - Derek and the Dominos\nSeptember - Earth, Wind & Fire\nBoogie Wonderland - Earth, Wind & Fire\nLe Freak - Chic\nDon't Stop 'Til You Get Enough - Michael Jackson\nY.M.C.A. - Village People\nHot Stuff - Donna Summer\nI Feel Love - Donna Summer\nSuper Trouper - ABBA\nFernando - ABBA\nTake a Chance on Me - ABBA\nMaggie May - Rod Stewart\nSultans of Swing - Dire Straits\nAnother Brick in the Wall - Pink Floyd\nSmoke on the Water - Deep Purple\nTiny Dancer - Elton John\nLive and Let Die - Wings",
+  "80": "Girls Just Want to Have Fun - Cyndi Lauper\nDon't You (Forget About Me) - Simple Minds\nWake Me Up Before You Go-Go - Wham!\nCareless Whisper - George Michael\nFaith - George Michael\nPour Some Sugar on Me - Def Leppard\nJump - Van Halen\nNever Gonna Give You Up - Rick Astley\nTake My Breath Away - Berlin\nWalk Like an Egyptian - The Bangles\nTainted Love - Soft Cell\nEverybody Wants to Rule the World - Tears for Fears\nRio - Duran Duran\nFootloose - Kenny Loggins",
+  "90": "Losing My Religion - R.E.M.\nTorn - Natalie Imbruglia\nZombie - The Cranberries\nMacarena - Los del Río\nMambo No. 5 - Lou Bega\nDon't Look Back in Anger - Oasis\nSong 2 - Blur\nCommon People - Pulp\nEverybody (Backstreet's Back) - Backstreet Boys\nBelieve - Cher\nMr. Jones - Counting Crows\nIris - Goo Goo Dolls\nTruly Madly Deeply - Savage Garden",
+  "2000": "Clocks - Coldplay\nSince U Been Gone - Kelly Clarkson\nSexyBack - Justin Timberlake\nBleeding Love - Leona Lewis\nI Gotta Feeling - The Black Eyed Peas\nComplicated - Avril Lavigne\nSk8er Boi - Avril Lavigne\nYeah! - Usher\nLose Control - Missy Elliott\nFeel Good Inc. - Gorillaz\nDani California - Red Hot Chili Peppers\nCrazy in Love - Beyoncé & Jay-Z",
+  "eurovision": "Fairytale - Alexander Rybak\nEuphoria - Loreen\nSatellite - Lena\nHard Rock Hallelujah - Lordi\nRise Like a Phoenix - Conchita Wurst\n1944 - Jamala\nToy - Netta\nArcade - Duncan Laurence\nZitti e buoni - Måneskin\nStefania - Kalush Orchestra\nTattoo - Loreen\nThe Code - Nemo\nHeroes - Måns Zelmerlöw\nOnly Teardrops - Emmelie de Forest\nWild Dances - Ruslana\nHold Me Now - Johnny Logan\nDiva - Dana International\nSpirit in the Sky - Keiino",
+  "movie": "Let It Go - Idina Menzel\nCircle of Life - Elton John\nSkyfall - Adele\nCity of Stars - Ryan Gosling & Emma Stone\nGhostbusters - Ray Parker Jr.\n(I've Had) The Time of My Life - Bill Medley & Jennifer Warnes\nDanger Zone - Kenny Loggins\nMen in Black - Will Smith\nI Don't Want to Miss a Thing - Aerosmith\nA Whole New World - Peabo Bryson & Regina Belle\nYou've Got a Friend in Me - Randy Newman\nWe Don't Talk About Bruno - Encanto\nHow Far I'll Go - Auli'i Cravalho\nEverything Is Awesome - Tegan and Sara & The Lonely Island\nInto the Unknown - Idina Menzel & AURORA",
+  "showtunes": "Defying Gravity - Wicked\nPopular - Wicked\nMemory - Cats\nThe Phantom of the Opera - The Phantom of the Opera\nOne Day More - Les Misérables\nI Dreamed a Dream - Les Misérables\nDo You Hear the People Sing? - Les Misérables\nSummer Nights - Grease\nYou're the One That I Want - Grease\nCell Block Tango - Chicago\nAll That Jazz - Chicago\nSeasons of Love - Rent\nTomorrow - Annie\nMy Favorite Things - The Sound of Music\nDo-Re-Mi - The Sound of Music\nMaria - West Side Story\nTonight - West Side Story\nSunrise, Sunset - Fiddler on the Roof\nAlexander Hamilton - Hamilton\nMy Shot - Hamilton",
+  "norsk": "Crying in the Rain - a-ha\nHunting High and Low - a-ha\nQueendom - AURORA\nSucker Punch - Sigrid\nHigher Love - Kygo & Whitney Houston\nFairytale - Alexander Rybak\nSpirit in the Sky - Keiino"
+ },
+ "tracks": [
+  {
+   "artist": "Rick Astley",
+   "title": "Never Gonna Give You Up",
+   "year": 1987,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Tears for Fears",
+   "title": "Everybody Wants to Rule the World",
+   "year": 1985,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Duran Duran",
+   "title": "Rio",
+   "year": 1982,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "R.E.M.",
+   "title": "Losing My Religion",
+   "year": 1991,
+   "country": "USA"
+  },
+  {
+   "artist": "Oasis",
+   "title": "Don't Look Back in Anger",
+   "year": 1996,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Blur",
+   "title": "Song 2",
+   "year": 1997,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Los del Río",
+   "title": "Macarena",
+   "year": 1993,
+   "country": "Spania"
+  },
+  {
+   "artist": "Natalie Imbruglia",
+   "title": "Torn",
+   "year": 1997,
+   "country": "Australia"
+  },
+  {
+   "artist": "The Cranberries",
+   "title": "Zombie",
+   "year": 1994,
+   "country": "Irland"
+  },
+  {
+   "artist": "Kelly Clarkson",
+   "title": "Since U Been Gone",
+   "year": 2004,
+   "country": "USA"
+  },
+  {
+   "artist": "The Black Eyed Peas",
+   "title": "I Gotta Feeling",
+   "year": 2009,
+   "country": "USA"
+  },
+  {
+   "artist": "Gorillaz",
+   "title": "Feel Good Inc.",
+   "year": 2005,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Usher",
+   "title": "Yeah!",
+   "year": 2004,
+   "country": "USA"
+  },
+  {
+   "artist": "Nelly",
+   "title": "Hot in Herre",
+   "year": 2002,
+   "country": "USA"
+  },
+  {
+   "artist": "Snoop Dogg",
+   "title": "Gin and Juice",
+   "year": 1994,
+   "country": "USA"
+  },
+  {
+   "artist": "Warren G & Nate Dogg",
+   "title": "Regulate",
+   "year": 1994,
+   "country": "USA"
+  },
+  {
+   "artist": "Kendrick Lamar",
+   "title": "DNA.",
+   "year": 2017,
+   "country": "USA"
+  },
+  {
+   "artist": "Kendrick Lamar",
+   "title": "Alright",
+   "year": 2015,
+   "country": "USA"
+  },
+  {
+   "artist": "Sigrid",
+   "title": "Sucker Punch",
+   "year": 2019,
+   "country": "Norge"
+  },
+  {
+   "artist": "AURORA",
+   "title": "Queendom",
+   "year": 2018,
+   "country": "Norge"
+  },
+  {
+   "artist": "Kygo & Whitney Houston",
+   "title": "Higher Love",
+   "year": 2019,
+   "country": "Norge"
+  },
+  {
+   "artist": "Donna Summer",
+   "title": "I Feel Love",
+   "year": 1977,
+   "country": "USA"
+  },
+  {
+   "artist": "Chic",
+   "title": "Le Freak",
+   "year": 1978,
+   "country": "USA"
+  },
+  {
+   "artist": "Earth, Wind & Fire",
+   "title": "September",
+   "year": 1978,
+   "country": "USA"
+  },
+  {
+   "artist": "Simple Minds",
+   "title": "Don't You (Forget About Me)",
+   "year": 1985,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Soft Cell",
+   "title": "Tainted Love",
+   "year": 1981,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Cyndi Lauper",
+   "title": "Girls Just Want to Have Fun",
+   "year": 1983,
+   "country": "USA"
+  },
+  {
+   "artist": "George Michael",
+   "title": "Faith",
+   "year": 1987,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Savage Garden",
+   "title": "Truly Madly Deeply",
+   "year": 1997,
+   "country": "Australia"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1-01",
+   "topic": "sport",
+   "prompt": "Hvilket land har flest gullmedaljer totalt i sommer-OL?",
+   "answer": "USA",
+   "wrong": [
+    "Kina",
+    "Storbritannia",
+    "Tyskland"
+   ],
+   "note": "USA har vunnet flest gull i sommer-OL gjennom tidene."
+  },
+  {
+   "id": "p1-02",
+   "topic": "sport",
+   "prompt": "Hvor mange spillere har ett håndballag på banen, keeper inkludert?",
+   "answer": "7",
+   "wrong": [
+    "6",
+    "8",
+    "11"
+   ],
+   "note": "Et håndballag har seks utespillere og en keeper på banen."
+  },
+  {
+   "id": "p1-03",
+   "topic": "sport",
+   "prompt": "Hvilket land er opprinnelsen til sumo?",
+   "answer": "Japan",
+   "wrong": [
+    "Kina",
+    "Sør-Korea",
+    "Thailand"
+   ],
+   "note": "Sumo er Japans nasjonalsport."
+  },
+  {
+   "id": "p1-04",
+   "topic": "sport",
+   "prompt": "Hva kalles ett slag under par på et golfhull?",
+   "answer": "Birdie",
+   "wrong": [
+    "Eagle",
+    "Bogey",
+    "Albatross"
+   ],
+   "note": "Eagle er to under, bogey er ett over."
+  },
+  {
+   "id": "p1-05",
+   "topic": "sport",
+   "prompt": "Hvor langt er et maratonløp?",
+   "answer": "42,195 km",
+   "wrong": [
+    "40 km",
+    "45 km",
+    "21,0975 km"
+   ],
+   "note": "Maratondistansen er 42,195 kilometer. Halvmaraton er halvparten."
+  },
+  {
+   "id": "p1-06",
+   "topic": "politikk",
+   "prompt": "Hva er hovedstaden i Canada?",
+   "answer": "Ottawa",
+   "wrong": [
+    "Toronto",
+    "Montreal",
+    "Vancouver"
+   ],
+   "note": "Ottawa er hovedstad, mens Toronto er den største byen."
+  },
+  {
+   "id": "p1-07",
+   "topic": "politikk",
+   "prompt": "Hvilket år ble unionen mellom Norge og Sverige oppløst?",
+   "answer": "1905",
+   "wrong": [
+    "1814",
+    "1920",
+    "1945"
+   ],
+   "note": "Unionen ble oppløst i 1905."
+  },
+  {
+   "id": "p1-08",
+   "topic": "politikk",
+   "prompt": "Hvor mange medlemsland har EU i dag?",
+   "answer": "27",
+   "wrong": [
+    "25",
+    "28",
+    "30"
+   ],
+   "note": "EU har hatt 27 medlemsland siden Storbritannia gikk ut i 2020."
+  },
+  {
+   "id": "p1-09",
+   "topic": "politikk",
+   "prompt": "Hvem var USAs første president?",
+   "answer": "George Washington",
+   "wrong": [
+    "Thomas Jefferson",
+    "John Adams",
+    "Abraham Lincoln"
+   ],
+   "note": "Washington var president fra 1789 til 1797."
+  },
+  {
+   "id": "p1-10",
+   "topic": "kunst",
+   "prompt": "Hvem malte «Stjernenatt»?",
+   "answer": "Vincent van Gogh",
+   "wrong": [
+    "Claude Monet",
+    "Pablo Picasso",
+    "Edvard Munch"
+   ],
+   "note": "Maleriet er fra 1889."
+  },
+  {
+   "id": "p1-11",
+   "topic": "kunst",
+   "prompt": "Hvilket museum har «Mona Lisa»?",
+   "answer": "Louvre",
+   "wrong": [
+    "Prado",
+    "Uffizi",
+    "British Museum"
+   ],
+   "note": "Louvre ligger i Paris."
+  },
+  {
+   "id": "p1-12",
+   "topic": "kunst",
+   "prompt": "Hvem komponerte «De fire årstider»?",
+   "answer": "Antonio Vivaldi",
+   "wrong": [
+    "Wolfgang Amadeus Mozart",
+    "Johann Sebastian Bach",
+    "Ludwig van Beethoven"
+   ],
+   "note": "Vivaldi skrev verket på 1720-tallet."
+  },
+  {
+   "id": "p1-13",
+   "topic": "kunst",
+   "prompt": "Hvem skrev «Romeo og Julie»?",
+   "answer": "William Shakespeare",
+   "wrong": [
+    "Charles Dickens",
+    "Henrik Ibsen",
+    "Molière"
+   ],
+   "note": "Stykket regnes fra 1590-årene."
+  },
+  {
+   "id": "p1-14",
+   "topic": "kunst",
+   "prompt": "Hvem skrev «Et dukkehjem»?",
+   "answer": "Henrik Ibsen",
+   "wrong": [
+    "Bjørnstjerne Bjørnson",
+    "Knut Hamsun",
+    "Jon Fosse"
+   ],
+   "note": "Stykket hadde urpremiere i 1879."
+  },
+  {
+   "id": "p1-15",
+   "topic": "diverse",
+   "prompt": "Hva er den kjemiske formelen for vann?",
+   "answer": "H2O",
+   "wrong": [
+    "CO2",
+    "O2",
+    "NaCl"
+   ],
+   "note": "Vann består av to hydrogenatomer og ett oksygenatom."
+  },
+  {
+   "id": "p1-16",
+   "topic": "diverse",
+   "prompt": "Hvilken planet er nærmest solen?",
+   "answer": "Merkur",
+   "wrong": [
+    "Venus",
+    "Mars",
+    "Jorden"
+   ],
+   "note": "Merkur er den innerste planeten."
+  },
+  {
+   "id": "p1-17",
+   "topic": "diverse",
+   "prompt": "Hvor mange tangenter har et standard piano?",
+   "answer": "88",
+   "wrong": [
+    "66",
+    "76",
+    "96"
+   ],
+   "note": "Et standard piano har 52 hvite og 36 svarte tangenter."
+  },
+  {
+   "id": "p1-18",
+   "topic": "diverse",
+   "prompt": "Hva er verdens største landdyr?",
+   "answer": "Afrikansk elefant",
+   "wrong": [
+    "Sjiraff",
+    "Flodhest",
+    "Neshorn"
+   ],
+   "note": "Den afrikanske savanneelefanten er størst."
+  },
+  {
+   "id": "p1-19",
+   "topic": "diverse",
+   "prompt": "Hvor mange sider har en sekskant?",
+   "answer": "6",
+   "wrong": [
+    "5",
+    "7",
+    "8"
+   ],
+   "note": "Heksa betyr seks."
+  },
+  {
+   "id": "p1-20",
+   "topic": "diverse",
+   "prompt": "Hva er hovedstaden i Australia?",
+   "answer": "Canberra",
+   "wrong": [
+    "Sydney",
+    "Melbourne",
+    "Brisbane"
+   ],
+   "note": "Mange tror det er Sydney, men Canberra er hovedstad."
+  },
+  {
+   "id": "p1-21",
+   "topic": "diverse",
+   "prompt": "Hvilken farge får du når du blander blått og gult?",
+   "answer": "Grønn",
+   "wrong": [
+    "Oransje",
+    "Lilla",
+    "Brun"
+   ],
+   "note": "Blått og gult er primærfarger, og sammen gir de grønt."
+  },
+  {
+   "id": "p1-22",
+   "topic": "diverse",
+   "prompt": "Hvilket språk har flest morsmålstalere i verden?",
+   "answer": "Mandarin",
+   "wrong": [
+    "Engelsk",
+    "Spansk",
+    "Hindi"
+   ],
+   "note": "Mandarin har over 900 millioner morsmålstalere."
+  }
+ ],
+ "mic": [
+  {
+   "title": "Dancing Queen",
+   "artist": "ABBA"
+  },
+  {
+   "title": "Mamma Mia",
+   "artist": "ABBA"
+  },
+  {
+   "title": "Waterloo",
+   "artist": "ABBA"
+  },
+  {
+   "title": "Sweet Caroline",
+   "artist": "Neil Diamond"
+  },
+  {
+   "title": "Livin' on a Prayer",
+   "artist": "Bon Jovi"
+  },
+  {
+   "title": "Don't Stop Believin'",
+   "artist": "Journey"
+  },
+  {
+   "title": "Bohemian Rhapsody",
+   "artist": "Queen"
+  },
+  {
+   "title": "Don't Stop Me Now",
+   "artist": "Queen"
+  },
+  {
+   "title": "We Will Rock You",
+   "artist": "Queen"
+  },
+  {
+   "title": "I Will Survive",
+   "artist": "Gloria Gaynor"
+  },
+  {
+   "title": "Girls Just Want to Have Fun",
+   "artist": "Cyndi Lauper"
+  },
+  {
+   "title": "Wannabe",
+   "artist": "Spice Girls"
+  },
+  {
+   "title": "I Want It That Way",
+   "artist": "Backstreet Boys"
+  },
+  {
+   "title": "Wonderwall",
+   "artist": "Oasis"
+  },
+  {
+   "title": "Don't Look Back in Anger",
+   "artist": "Oasis"
+  },
+  {
+   "title": "Mr. Brightside",
+   "artist": "The Killers"
+  },
+  {
+   "title": "Take Me Home, Country Roads",
+   "artist": "John Denver"
+  },
+  {
+   "title": "Hey Jude",
+   "artist": "The Beatles"
+  },
+  {
+   "title": "Let It Be",
+   "artist": "The Beatles"
+  },
+  {
+   "title": "Twist and Shout",
+   "artist": "The Beatles"
+  },
+  {
+   "title": "Yellow",
+   "artist": "Coldplay"
+  },
+  {
+   "title": "Perfect",
+   "artist": "Ed Sheeran"
+  },
+  {
+   "title": "Shape of You",
+   "artist": "Ed Sheeran"
+  },
+  {
+   "title": "Hallelujah",
+   "artist": "Leonard Cohen"
+  },
+  {
+   "title": "Stand by Me",
+   "artist": "Ben E. King"
+  },
+  {
+   "title": "Sweet Home Alabama",
+   "artist": "Lynyrd Skynyrd"
+  },
+  {
+   "title": "Summer of '69",
+   "artist": "Bryan Adams"
+  },
+  {
+   "title": "Happy",
+   "artist": "Pharrell Williams"
+  },
+  {
+   "title": "Uptown Funk",
+   "artist": "Bruno Mars"
+  },
+  {
+   "title": "Just the Way You Are",
+   "artist": "Bruno Mars"
+  },
+  {
+   "title": "Three Little Birds",
+   "artist": "Bob Marley"
+  },
+  {
+   "title": "No Woman, No Cry",
+   "artist": "Bob Marley"
+  },
+  {
+   "title": "Knockin' on Heaven's Door",
+   "artist": "Bob Dylan"
+  },
+  {
+   "title": "My Way",
+   "artist": "Frank Sinatra"
+  },
+  {
+   "title": "Fly Me to the Moon",
+   "artist": "Frank Sinatra"
+  },
+  {
+   "title": "Sex Bomb",
+   "artist": "Tom Jones"
+  },
+  {
+   "title": "Delilah",
+   "artist": "Tom Jones"
+  },
+  {
+   "title": "Proud Mary",
+   "artist": "Tina Turner"
+  },
+  {
+   "title": "Africa",
+   "artist": "Toto"
+  },
+  {
+   "title": "Footloose",
+   "artist": "Kenny Loggins"
+  },
+  {
+   "title": "Y.M.C.A.",
+   "artist": "Village People"
+  },
+  {
+   "title": "Fairytale",
+   "artist": "Alexander Rybak"
+  },
+  {
+   "title": "Ring of Fire",
+   "artist": "Johnny Cash"
+  },
+  {
+   "title": "Jolene",
+   "artist": "Dolly Parton"
+  },
+  {
+   "title": "9 to 5",
+   "artist": "Dolly Parton"
+  },
+  {
+   "title": "Torn",
+   "artist": "Natalie Imbruglia"
+  },
+  {
+   "title": "Oh, Pretty Woman",
+   "artist": "Roy Orbison"
+  },
+  {
+   "title": "Hit the Road Jack",
+   "artist": "Ray Charles"
+  },
+  {
+   "title": "Can't Take My Eyes Off You",
+   "artist": "Frankie Valli"
+  },
+  {
+   "title": "Come On Eileen",
+   "artist": "Dexys Midnight Runners"
+  },
+  {
+   "title": "Eye of the Tiger",
+   "artist": "Survivor"
+  },
+  {
+   "title": "Don't Worry, Be Happy",
+   "artist": "Bobby McFerrin"
+  },
+  {
+   "title": "What a Wonderful World",
+   "artist": "Louis Armstrong"
+  },
+  {
+   "title": "Brown Eyed Girl",
+   "artist": "Van Morrison"
+  },
+  {
+   "title": "Daydream Believer",
+   "artist": "The Monkees"
+  },
+  {
+   "title": "Lola",
+   "artist": "The Kinks"
+  }
+ ]
+}
