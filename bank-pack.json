@@ -1,0 +1,3293 @@
+{
+ "version": 1,
+ "updated": "2026-12-18",
+ "bingo": {
+  "hiphop": "Regulate - Warren G & Nate Dogg\nGin and Juice - Snoop Dogg\nDrop It Like It's Hot - Snoop Dogg & Pharrell Williams\nJesus Walks - Kanye West\nAlright - Kendrick Lamar\nDNA. - Kendrick Lamar\nNot Like Us - Kendrick Lamar\nHot in Herre - Nelly\nDilemma - Nelly & Kelly Rowland\nCrank That (Soulja Boy) - Soulja Boy\nThe Box - Roddy Ricch\nGoosebumps - Travis Scott\nDear Mama - 2Pac\nMo Money Mo Problems - The Notorious B.I.G.",
+  "70": "Dreams - Fleetwood Mac\nTake Me Home, Country Roads - John Denver\nKnockin' on Heaven's Door - Bob Dylan\nLayla - Derek and the Dominos\nSeptember - Earth, Wind & Fire\nBoogie Wonderland - Earth, Wind & Fire\nLe Freak - Chic\nDon't Stop 'Til You Get Enough - Michael Jackson\nY.M.C.A. - Village People\nHot Stuff - Donna Summer\nI Feel Love - Donna Summer\nSuper Trouper - ABBA\nFernando - ABBA\nTake a Chance on Me - ABBA\nMaggie May - Rod Stewart\nSultans of Swing - Dire Straits\nAnother Brick in the Wall - Pink Floyd\nSmoke on the Water - Deep Purple\nTiny Dancer - Elton John\nLive and Let Die - Wings",
+  "80": "Girls Just Want to Have Fun - Cyndi Lauper\nDon't You (Forget About Me) - Simple Minds\nWake Me Up Before You Go-Go - Wham!\nCareless Whisper - George Michael\nFaith - George Michael\nPour Some Sugar on Me - Def Leppard\nJump - Van Halen\nNever Gonna Give You Up - Rick Astley\nTake My Breath Away - Berlin\nWalk Like an Egyptian - The Bangles\nTainted Love - Soft Cell\nEverybody Wants to Rule the World - Tears for Fears\nRio - Duran Duran\nFootloose - Kenny Loggins",
+  "90": "Losing My Religion - R.E.M.\nTorn - Natalie Imbruglia\nZombie - The Cranberries\nMacarena - Los del Río\nMambo No. 5 - Lou Bega\nDon't Look Back in Anger - Oasis\nSong 2 - Blur\nCommon People - Pulp\nEverybody (Backstreet's Back) - Backstreet Boys\nBelieve - Cher\nMr. Jones - Counting Crows\nIris - Goo Goo Dolls\nTruly Madly Deeply - Savage Garden",
+  "2000": "Clocks - Coldplay\nSince U Been Gone - Kelly Clarkson\nSexyBack - Justin Timberlake\nBleeding Love - Leona Lewis\nI Gotta Feeling - The Black Eyed Peas\nComplicated - Avril Lavigne\nSk8er Boi - Avril Lavigne\nYeah! - Usher\nLose Control - Missy Elliott\nFeel Good Inc. - Gorillaz\nDani California - Red Hot Chili Peppers\nCrazy in Love - Beyoncé & Jay-Z",
+  "eurovision": "Fairytale - Alexander Rybak\nEuphoria - Loreen\nSatellite - Lena\nHard Rock Hallelujah - Lordi\nRise Like a Phoenix - Conchita Wurst\n1944 - Jamala\nToy - Netta\nArcade - Duncan Laurence\nZitti e buoni - Måneskin\nStefania - Kalush Orchestra\nTattoo - Loreen\nThe Code - Nemo\nHeroes - Måns Zelmerlöw\nOnly Teardrops - Emmelie de Forest\nWild Dances - Ruslana\nHold Me Now - Johnny Logan\nDiva - Dana International\nSpirit in the Sky - Keiino",
+  "movie": "Let It Go - Idina Menzel\nCircle of Life - Elton John\nSkyfall - Adele\nCity of Stars - Ryan Gosling & Emma Stone\nGhostbusters - Ray Parker Jr.\n(I've Had) The Time of My Life - Bill Medley & Jennifer Warnes\nDanger Zone - Kenny Loggins\nMen in Black - Will Smith\nI Don't Want to Miss a Thing - Aerosmith\nA Whole New World - Peabo Bryson & Regina Belle\nYou've Got a Friend in Me - Randy Newman\nWe Don't Talk About Bruno - Encanto\nHow Far I'll Go - Auli'i Cravalho\nEverything Is Awesome - Tegan and Sara & The Lonely Island\nInto the Unknown - Idina Menzel & AURORA",
+  "showtunes": "Defying Gravity - Wicked\nPopular - Wicked\nMemory - Cats\nThe Phantom of the Opera - The Phantom of the Opera\nOne Day More - Les Misérables\nI Dreamed a Dream - Les Misérables\nDo You Hear the People Sing? - Les Misérables\nSummer Nights - Grease\nYou're the One That I Want - Grease\nCell Block Tango - Chicago\nAll That Jazz - Chicago\nSeasons of Love - Rent\nTomorrow - Annie\nMy Favorite Things - The Sound of Music\nDo-Re-Mi - The Sound of Music\nMaria - West Side Story\nTonight - West Side Story\nSunrise, Sunset - Fiddler on the Roof\nAlexander Hamilton - Hamilton\nMy Shot - Hamilton",
+  "norsk": "Crying in the Rain - a-ha\nHunting High and Low - a-ha\nQueendom - AURORA\nSucker Punch - Sigrid\nHigher Love - Kygo & Whitney Houston\nFairytale - Alexander Rybak\nSpirit in the Sky - Keiino"
+ },
+ "tracks": [
+  {
+   "artist": "Rick Astley",
+   "title": "Never Gonna Give You Up",
+   "year": 1987,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Tears for Fears",
+   "title": "Everybody Wants to Rule the World",
+   "year": 1985,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Duran Duran",
+   "title": "Rio",
+   "year": 1982,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "R.E.M.",
+   "title": "Losing My Religion",
+   "year": 1991,
+   "country": "USA"
+  },
+  {
+   "artist": "Oasis",
+   "title": "Don't Look Back in Anger",
+   "year": 1996,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Blur",
+   "title": "Song 2",
+   "year": 1997,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Los del Río",
+   "title": "Macarena",
+   "year": 1993,
+   "country": "Spania"
+  },
+  {
+   "artist": "Natalie Imbruglia",
+   "title": "Torn",
+   "year": 1997,
+   "country": "Australia"
+  },
+  {
+   "artist": "The Cranberries",
+   "title": "Zombie",
+   "year": 1994,
+   "country": "Irland"
+  },
+  {
+   "artist": "Kelly Clarkson",
+   "title": "Since U Been Gone",
+   "year": 2004,
+   "country": "USA"
+  },
+  {
+   "artist": "The Black Eyed Peas",
+   "title": "I Gotta Feeling",
+   "year": 2009,
+   "country": "USA"
+  },
+  {
+   "artist": "Gorillaz",
+   "title": "Feel Good Inc.",
+   "year": 2005,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Usher",
+   "title": "Yeah!",
+   "year": 2004,
+   "country": "USA"
+  },
+  {
+   "artist": "Nelly",
+   "title": "Hot in Herre",
+   "year": 2002,
+   "country": "USA"
+  },
+  {
+   "artist": "Snoop Dogg",
+   "title": "Gin and Juice",
+   "year": 1994,
+   "country": "USA"
+  },
+  {
+   "artist": "Warren G & Nate Dogg",
+   "title": "Regulate",
+   "year": 1994,
+   "country": "USA"
+  },
+  {
+   "artist": "Kendrick Lamar",
+   "title": "DNA.",
+   "year": 2017,
+   "country": "USA"
+  },
+  {
+   "artist": "Kendrick Lamar",
+   "title": "Alright",
+   "year": 2015,
+   "country": "USA"
+  },
+  {
+   "artist": "Sigrid",
+   "title": "Sucker Punch",
+   "year": 2019,
+   "country": "Norge"
+  },
+  {
+   "artist": "AURORA",
+   "title": "Queendom",
+   "year": 2018,
+   "country": "Norge"
+  },
+  {
+   "artist": "Kygo & Whitney Houston",
+   "title": "Higher Love",
+   "year": 2019,
+   "country": "Norge"
+  },
+  {
+   "artist": "Donna Summer",
+   "title": "I Feel Love",
+   "year": 1977,
+   "country": "USA"
+  },
+  {
+   "artist": "Chic",
+   "title": "Le Freak",
+   "year": 1978,
+   "country": "USA"
+  },
+  {
+   "artist": "Earth, Wind & Fire",
+   "title": "September",
+   "year": 1978,
+   "country": "USA"
+  },
+  {
+   "artist": "Simple Minds",
+   "title": "Don't You (Forget About Me)",
+   "year": 1985,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Soft Cell",
+   "title": "Tainted Love",
+   "year": 1981,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Cyndi Lauper",
+   "title": "Girls Just Want to Have Fun",
+   "year": 1983,
+   "country": "USA"
+  },
+  {
+   "artist": "George Michael",
+   "title": "Faith",
+   "year": 1987,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Savage Garden",
+   "title": "Truly Madly Deeply",
+   "year": 1997,
+   "country": "Australia"
+  },
+  {
+   "artist": "Queen",
+   "title": "We Will Rock You",
+   "year": 1977,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Queen",
+   "title": "Under Pressure",
+   "year": 1981,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "The Rolling Stones",
+   "title": "Paint It Black",
+   "year": 1966,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "The Rolling Stones",
+   "title": "Satisfaction",
+   "year": 1965,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Pink Floyd",
+   "title": "Another Brick in the Wall",
+   "year": 1979,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Elton John",
+   "title": "I'm Still Standing",
+   "year": 1983,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "David Bowie",
+   "title": "Let's Dance",
+   "year": 1983,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "George Michael",
+   "title": "Careless Whisper",
+   "year": 1984,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Wham!",
+   "title": "Last Christmas",
+   "year": 1984,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Wham!",
+   "title": "Wake Me Up Before You Go-Go",
+   "year": 1984,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Culture Club",
+   "title": "Karma Chameleon",
+   "year": 1983,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Spandau Ballet",
+   "title": "True",
+   "year": 1983,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Eurythmics",
+   "title": "Sweet Dreams",
+   "year": 1983,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Depeche Mode",
+   "title": "Enjoy the Silence",
+   "year": 1990,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "The Cure",
+   "title": "Friday I'm in Love",
+   "year": 1992,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Take That",
+   "title": "Back for Good",
+   "year": 1995,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Robbie Williams",
+   "title": "Angels",
+   "year": 1997,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Sting",
+   "title": "Englishman in New York",
+   "year": 1987,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "The Police",
+   "title": "Roxanne",
+   "year": 1978,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Phil Collins",
+   "title": "In the Air Tonight",
+   "year": 1981,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Rod Stewart",
+   "title": "Maggie May",
+   "year": 1971,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Cliff Richard",
+   "title": "Devil Woman",
+   "year": 1976,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Tom Jones",
+   "title": "Sex Bomb",
+   "year": 1999,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Michael Jackson",
+   "title": "Thriller",
+   "year": 1982,
+   "country": "USA"
+  },
+  {
+   "artist": "Prince",
+   "title": "Kiss",
+   "year": 1986,
+   "country": "USA"
+  },
+  {
+   "artist": "Madonna",
+   "title": "Like a Prayer",
+   "year": 1989,
+   "country": "USA"
+  },
+  {
+   "artist": "Madonna",
+   "title": "Vogue",
+   "year": 1990,
+   "country": "USA"
+  },
+  {
+   "artist": "Madonna",
+   "title": "Material Girl",
+   "year": 1984,
+   "country": "USA"
+  },
+  {
+   "artist": "Whitney Houston",
+   "title": "I Wanna Dance with Somebody",
+   "year": 1987,
+   "country": "USA"
+  },
+  {
+   "artist": "Mariah Carey",
+   "title": "Hero",
+   "year": 1993,
+   "country": "USA"
+  },
+  {
+   "artist": "Tina Turner",
+   "title": "The Best",
+   "year": 1989,
+   "country": "USA"
+  },
+  {
+   "artist": "Bruce Springsteen",
+   "title": "Born in the U.S.A.",
+   "year": 1984,
+   "country": "USA"
+  },
+  {
+   "artist": "Bon Jovi",
+   "title": "It's My Life",
+   "year": 2000,
+   "country": "USA"
+  },
+  {
+   "artist": "Nirvana",
+   "title": "Come as You Are",
+   "year": 1991,
+   "country": "USA"
+  },
+  {
+   "artist": "Red Hot Chili Peppers",
+   "title": "Under the Bridge",
+   "year": 1991,
+   "country": "USA"
+  },
+  {
+   "artist": "Green Day",
+   "title": "Basket Case",
+   "year": 1994,
+   "country": "USA"
+  },
+  {
+   "artist": "Eminem",
+   "title": "Without Me",
+   "year": 2002,
+   "country": "USA"
+  },
+  {
+   "artist": "Eminem",
+   "title": "Stan",
+   "year": 2000,
+   "country": "USA"
+  },
+  {
+   "artist": "Kanye West",
+   "title": "Stronger",
+   "year": 2007,
+   "country": "USA"
+  },
+  {
+   "artist": "Jay-Z",
+   "title": "Empire State of Mind",
+   "year": 2009,
+   "country": "USA"
+  },
+  {
+   "artist": "Rihanna",
+   "title": "We Found Love",
+   "year": 2011,
+   "country": "Barbados"
+  },
+  {
+   "artist": "Justin Timberlake",
+   "title": "Cry Me a River",
+   "year": 2002,
+   "country": "USA"
+  },
+  {
+   "artist": "NSYNC",
+   "title": "Bye Bye Bye",
+   "year": 2000,
+   "country": "USA"
+  },
+  {
+   "artist": "Pink",
+   "title": "Just Give Me a Reason",
+   "year": 2012,
+   "country": "USA"
+  },
+  {
+   "artist": "P!nk",
+   "title": "So What",
+   "year": 2008,
+   "country": "USA"
+  },
+  {
+   "artist": "Drake",
+   "title": "One Dance",
+   "year": 2016,
+   "country": "Canada"
+  },
+  {
+   "artist": "Shania Twain",
+   "title": "Man! I Feel Like a Woman!",
+   "year": 1997,
+   "country": "Canada"
+  },
+  {
+   "artist": "Avril Lavigne",
+   "title": "Complicated",
+   "year": 2002,
+   "country": "Canada"
+  },
+  {
+   "artist": "Alanis Morissette",
+   "title": "Ironic",
+   "year": 1995,
+   "country": "Canada"
+  },
+  {
+   "artist": "Doja Cat",
+   "title": "Say So",
+   "year": 2019,
+   "country": "USA"
+  },
+  {
+   "artist": "Lizzo",
+   "title": "Good as Hell",
+   "year": 2016,
+   "country": "USA"
+  },
+  {
+   "artist": "Miley Cyrus",
+   "title": "Wrecking Ball",
+   "year": 2013,
+   "country": "USA"
+  },
+  {
+   "artist": "Imagine Dragons",
+   "title": "Radioactive",
+   "year": 2012,
+   "country": "USA"
+  },
+  {
+   "artist": "Maroon 5",
+   "title": "Sugar",
+   "year": 2015,
+   "country": "USA"
+  },
+  {
+   "artist": "AC/DC",
+   "title": "Back in Black",
+   "year": 1980,
+   "country": "Australia"
+  },
+  {
+   "artist": "INXS",
+   "title": "Need You Tonight",
+   "year": 1987,
+   "country": "Australia"
+  },
+  {
+   "artist": "Kylie Minogue",
+   "title": "Can't Get You Out of My Head",
+   "year": 2001,
+   "country": "Australia"
+  },
+  {
+   "artist": "Sia",
+   "title": "Chandelier",
+   "year": 2014,
+   "country": "Australia"
+  },
+  {
+   "artist": "Tame Impala",
+   "title": "The Less I Know the Better",
+   "year": 2015,
+   "country": "Australia"
+  },
+  {
+   "artist": "Shakira",
+   "title": "Waka Waka",
+   "year": 2010,
+   "country": "Colombia"
+  },
+  {
+   "artist": "Ricky Martin",
+   "title": "Livin' la Vida Loca",
+   "year": 1999,
+   "country": "Puerto Rico"
+  },
+  {
+   "artist": "Enrique Iglesias",
+   "title": "Hero",
+   "year": 2001,
+   "country": "Spania"
+  },
+  {
+   "artist": "Julio Iglesias",
+   "title": "Begin the Beguine",
+   "year": 1981,
+   "country": "Spania"
+  },
+  {
+   "artist": "U2",
+   "title": "One",
+   "year": 1991,
+   "country": "Irland"
+  },
+  {
+   "artist": "U2",
+   "title": "Beautiful Day",
+   "year": 2000,
+   "country": "Irland"
+  },
+  {
+   "artist": "Sinéad O'Connor",
+   "title": "Nothing Compares 2 U",
+   "year": 1990,
+   "country": "Irland"
+  },
+  {
+   "artist": "Enya",
+   "title": "Orinoco Flow",
+   "year": 1988,
+   "country": "Irland"
+  },
+  {
+   "artist": "Hozier",
+   "title": "Take Me to Church",
+   "year": 2013,
+   "country": "Irland"
+  },
+  {
+   "artist": "ABBA",
+   "title": "Take a Chance on Me",
+   "year": 1977,
+   "country": "Sverige"
+  },
+  {
+   "artist": "Roxette",
+   "title": "It Must Have Been Love",
+   "year": 1990,
+   "country": "Sverige"
+  },
+  {
+   "artist": "Eric Prydz",
+   "title": "Call on Me",
+   "year": 2004,
+   "country": "Sverige"
+  },
+  {
+   "artist": "Lykke Li",
+   "title": "I Follow Rivers",
+   "year": 2011,
+   "country": "Sverige"
+  },
+  {
+   "artist": "Måneskin",
+   "title": "Beggin'",
+   "year": 2021,
+   "country": "Italia"
+  },
+  {
+   "artist": "Laura Pausini",
+   "title": "La solitudine",
+   "year": 1993,
+   "country": "Italia"
+  },
+  {
+   "artist": "Eros Ramazzotti",
+   "title": "Più bella cosa",
+   "year": 1996,
+   "country": "Italia"
+  },
+  {
+   "artist": "Gigliola Cinquetti",
+   "title": "Dio come ti amo",
+   "year": 1966,
+   "country": "Italia"
+  },
+  {
+   "artist": "Stromae",
+   "title": "Alors on danse",
+   "year": 2009,
+   "country": "Belgia"
+  },
+  {
+   "artist": "Stromae",
+   "title": "Papaoutai",
+   "year": 2013,
+   "country": "Belgia"
+  },
+  {
+   "artist": "Edith Piaf",
+   "title": "La Vie en rose",
+   "year": 1947,
+   "country": "Frankrike"
+  },
+  {
+   "artist": "Scorpions",
+   "title": "Wind of Change",
+   "year": 1990,
+   "country": "Tyskland"
+  },
+  {
+   "artist": "Kraftwerk",
+   "title": "The Model",
+   "year": 1978,
+   "country": "Tyskland"
+  },
+  {
+   "artist": "Modern Talking",
+   "title": "You're My Heart, You're My Soul",
+   "year": 1985,
+   "country": "Tyskland"
+  },
+  {
+   "artist": "Tokio Hotel",
+   "title": "Monsoon",
+   "year": 2007,
+   "country": "Tyskland"
+  },
+  {
+   "artist": "A-ha",
+   "title": "Crying in the Rain",
+   "year": 1990,
+   "country": "Norge"
+  },
+  {
+   "artist": "Jonas Brothers",
+   "title": "Sucker",
+   "year": 2019,
+   "country": "USA"
+  },
+  {
+   "artist": "Röyksopp",
+   "title": "What Else Is There?",
+   "year": 2005,
+   "country": "Norge"
+  },
+  {
+   "artist": "Lene Marlin",
+   "title": "Sitting Down Here",
+   "year": 1999,
+   "country": "Norge"
+  },
+  {
+   "artist": "Bobbysocks",
+   "title": "La det swinge",
+   "year": 1985,
+   "country": "Norge"
+  },
+  {
+   "artist": "Secret Garden",
+   "title": "Nocturne",
+   "year": 1995,
+   "country": "Norge"
+  },
+  {
+   "artist": "Alexander Rybak",
+   "title": "Fairytale",
+   "year": 2009,
+   "country": "Norge"
+  },
+  {
+   "artist": "Jahn Teigen",
+   "title": "Mil etter mil",
+   "year": 1978,
+   "country": "Norge"
+  },
+  {
+   "artist": "Maria Mena",
+   "title": "You're the Only One",
+   "year": 2004,
+   "country": "Norge"
+  },
+  {
+   "artist": "Zedd, Maren Morris & Grey",
+   "title": "The Middle",
+   "year": 2018,
+   "country": "USA"
+  },
+  {
+   "artist": "Elvis Presley",
+   "title": "Suspicious Minds",
+   "year": 1969,
+   "country": "USA"
+  },
+  {
+   "artist": "Elvis Presley",
+   "title": "Jailhouse Rock",
+   "year": 1957,
+   "country": "USA"
+  },
+  {
+   "artist": "Elvis Presley",
+   "title": "Can't Help Falling in Love",
+   "year": 1961,
+   "country": "USA"
+  },
+  {
+   "artist": "Frank Sinatra",
+   "title": "New York, New York",
+   "year": 1980,
+   "country": "USA"
+  },
+  {
+   "artist": "Ray Charles",
+   "title": "Hit the Road Jack",
+   "year": 1961,
+   "country": "USA"
+  },
+  {
+   "artist": "Marvin Gaye",
+   "title": "Let's Get It On",
+   "year": 1973,
+   "country": "USA"
+  },
+  {
+   "artist": "Bill Withers",
+   "title": "Ain't No Sunshine",
+   "year": 1971,
+   "country": "USA"
+  },
+  {
+   "artist": "Village People",
+   "title": "Y.M.C.A.",
+   "year": 1978,
+   "country": "USA"
+  },
+  {
+   "artist": "Kool & The Gang",
+   "title": "Celebration",
+   "year": 1980,
+   "country": "USA"
+  },
+  {
+   "artist": "Bonnie Tyler",
+   "title": "Total Eclipse of the Heart",
+   "year": 1983,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Dire Straits",
+   "title": "Sultans of Swing",
+   "year": 1978,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Dire Straits",
+   "title": "Money for Nothing",
+   "year": 1985,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Simply Red",
+   "title": "Holding Back the River",
+   "year": 1989,
+   "country": "Storbritannia"
+  },
+  {
+   "artist": "Bob Marley",
+   "title": "Three Little Birds",
+   "year": 1977,
+   "country": "Jamaica"
+  },
+  {
+   "artist": "Bob Marley",
+   "title": "No Woman, No Cry",
+   "year": 1974,
+   "country": "Jamaica"
+  },
+  {
+   "artist": "Bob Marley",
+   "title": "Is This Love",
+   "year": 1978,
+   "country": "Jamaica"
+  },
+  {
+   "artist": "Sean Paul",
+   "title": "Temperature",
+   "year": 2005,
+   "country": "Jamaica"
+  }
+ ],
+ "facts": [
+  {
+   "id": "p1-01",
+   "topic": "sport",
+   "prompt": "Hvilket land har flest gullmedaljer totalt i sommer-OL?",
+   "answer": "USA",
+   "wrong": [
+    "Kina",
+    "Storbritannia",
+    "Tyskland"
+   ],
+   "note": "USA har vunnet flest gull i sommer-OL gjennom tidene."
+  },
+  {
+   "id": "p1-02",
+   "topic": "sport",
+   "prompt": "Hvor mange spillere har ett håndballag på banen, keeper inkludert?",
+   "answer": "7",
+   "wrong": [
+    "6",
+    "8",
+    "11"
+   ],
+   "note": "Et håndballag har seks utespillere og en keeper på banen."
+  },
+  {
+   "id": "p1-03",
+   "topic": "sport",
+   "prompt": "Hvilket land er opprinnelsen til sumo?",
+   "answer": "Japan",
+   "wrong": [
+    "Kina",
+    "Sør-Korea",
+    "Thailand"
+   ],
+   "note": "Sumo er Japans nasjonalsport."
+  },
+  {
+   "id": "p1-04",
+   "topic": "sport",
+   "prompt": "Hva kalles ett slag under par på et golfhull?",
+   "answer": "Birdie",
+   "wrong": [
+    "Eagle",
+    "Bogey",
+    "Albatross"
+   ],
+   "note": "Eagle er to under, bogey er ett over."
+  },
+  {
+   "id": "p1-05",
+   "topic": "sport",
+   "prompt": "Hvor langt er et maratonløp?",
+   "answer": "42,195 km",
+   "wrong": [
+    "40 km",
+    "45 km",
+    "21,0975 km"
+   ],
+   "note": "Maratondistansen er 42,195 kilometer. Halvmaraton er halvparten."
+  },
+  {
+   "id": "p1-06",
+   "topic": "politikk",
+   "prompt": "Hva er hovedstaden i Canada?",
+   "answer": "Ottawa",
+   "wrong": [
+    "Toronto",
+    "Montreal",
+    "Vancouver"
+   ],
+   "note": "Ottawa er hovedstad, mens Toronto er den største byen."
+  },
+  {
+   "id": "p1-07",
+   "topic": "politikk",
+   "prompt": "Hvilket år ble unionen mellom Norge og Sverige oppløst?",
+   "answer": "1905",
+   "wrong": [
+    "1814",
+    "1920",
+    "1945"
+   ],
+   "note": "Unionen ble oppløst i 1905."
+  },
+  {
+   "id": "p1-08",
+   "topic": "politikk",
+   "prompt": "Hvor mange medlemsland har EU i dag?",
+   "answer": "27",
+   "wrong": [
+    "25",
+    "28",
+    "30"
+   ],
+   "note": "EU har hatt 27 medlemsland siden Storbritannia gikk ut i 2020."
+  },
+  {
+   "id": "p1-09",
+   "topic": "politikk",
+   "prompt": "Hvem var USAs første president?",
+   "answer": "George Washington",
+   "wrong": [
+    "Thomas Jefferson",
+    "John Adams",
+    "Abraham Lincoln"
+   ],
+   "note": "Washington var president fra 1789 til 1797."
+  },
+  {
+   "id": "p1-10",
+   "topic": "kunst",
+   "prompt": "Hvem malte «Stjernenatt»?",
+   "answer": "Vincent van Gogh",
+   "wrong": [
+    "Claude Monet",
+    "Pablo Picasso",
+    "Edvard Munch"
+   ],
+   "note": "Maleriet er fra 1889."
+  },
+  {
+   "id": "p1-11",
+   "topic": "kunst",
+   "prompt": "Hvilket museum har «Mona Lisa»?",
+   "answer": "Louvre",
+   "wrong": [
+    "Prado",
+    "Uffizi",
+    "British Museum"
+   ],
+   "note": "Louvre ligger i Paris."
+  },
+  {
+   "id": "p1-12",
+   "topic": "kunst",
+   "prompt": "Hvem komponerte «De fire årstider»?",
+   "answer": "Antonio Vivaldi",
+   "wrong": [
+    "Wolfgang Amadeus Mozart",
+    "Johann Sebastian Bach",
+    "Ludwig van Beethoven"
+   ],
+   "note": "Vivaldi skrev verket på 1720-tallet."
+  },
+  {
+   "id": "p1-13",
+   "topic": "kunst",
+   "prompt": "Hvem skrev «Romeo og Julie»?",
+   "answer": "William Shakespeare",
+   "wrong": [
+    "Charles Dickens",
+    "Henrik Ibsen",
+    "Molière"
+   ],
+   "note": "Stykket regnes fra 1590-årene."
+  },
+  {
+   "id": "p1-14",
+   "topic": "kunst",
+   "prompt": "Hvem skrev «Et dukkehjem»?",
+   "answer": "Henrik Ibsen",
+   "wrong": [
+    "Bjørnstjerne Bjørnson",
+    "Knut Hamsun",
+    "Jon Fosse"
+   ],
+   "note": "Stykket hadde urpremiere i 1879."
+  },
+  {
+   "id": "p1-15",
+   "topic": "diverse",
+   "prompt": "Hva er den kjemiske formelen for vann?",
+   "answer": "H2O",
+   "wrong": [
+    "CO2",
+    "O2",
+    "NaCl"
+   ],
+   "note": "Vann består av to hydrogenatomer og ett oksygenatom."
+  },
+  {
+   "id": "p1-16",
+   "topic": "diverse",
+   "prompt": "Hvilken planet er nærmest solen?",
+   "answer": "Merkur",
+   "wrong": [
+    "Venus",
+    "Mars",
+    "Jorden"
+   ],
+   "note": "Merkur er den innerste planeten."
+  },
+  {
+   "id": "p1-17",
+   "topic": "diverse",
+   "prompt": "Hvor mange tangenter har et standard piano?",
+   "answer": "88",
+   "wrong": [
+    "66",
+    "76",
+    "96"
+   ],
+   "note": "Et standard piano har 52 hvite og 36 svarte tangenter."
+  },
+  {
+   "id": "p1-18",
+   "topic": "diverse",
+   "prompt": "Hva er verdens største landdyr?",
+   "answer": "Afrikansk elefant",
+   "wrong": [
+    "Sjiraff",
+    "Flodhest",
+    "Neshorn"
+   ],
+   "note": "Den afrikanske savanneelefanten er størst."
+  },
+  {
+   "id": "p1-19",
+   "topic": "diverse",
+   "prompt": "Hvor mange sider har en sekskant?",
+   "answer": "6",
+   "wrong": [
+    "5",
+    "7",
+    "8"
+   ],
+   "note": "Heksa betyr seks."
+  },
+  {
+   "id": "p1-20",
+   "topic": "diverse",
+   "prompt": "Hva er hovedstaden i Australia?",
+   "answer": "Canberra",
+   "wrong": [
+    "Sydney",
+    "Melbourne",
+    "Brisbane"
+   ],
+   "note": "Mange tror det er Sydney, men Canberra er hovedstad."
+  },
+  {
+   "id": "p1-21",
+   "topic": "diverse",
+   "prompt": "Hvilken farge får du når du blander blått og gult?",
+   "answer": "Grønn",
+   "wrong": [
+    "Oransje",
+    "Lilla",
+    "Brun"
+   ],
+   "note": "Blått og gult er primærfarger, og sammen gir de grønt."
+  },
+  {
+   "id": "p1-22",
+   "topic": "diverse",
+   "prompt": "Hvilket språk har flest morsmålstalere i verden?",
+   "answer": "Mandarin",
+   "wrong": [
+    "Engelsk",
+    "Spansk",
+    "Hindi"
+   ],
+   "note": "Mandarin har over 900 millioner morsmålstalere."
+  },
+  {
+   "id": "p2-001",
+   "topic": "sport",
+   "prompt": "Hvilket land har vunnet flest fotball-VM for menn?",
+   "answer": "Brasil",
+   "wrong": [
+    "Tyskland",
+    "Italia",
+    "Argentina"
+   ],
+   "note": "Brasil har vunnet fem ganger, sist i 2002."
+  },
+  {
+   "id": "p2-002",
+   "topic": "sport",
+   "prompt": "Hvilket land vant fotball-VM for menn i 2022?",
+   "answer": "Argentina",
+   "wrong": [
+    "Frankrike",
+    "Kroatia",
+    "Brasil"
+   ],
+   "note": "Argentina slo Frankrike etter straffespark i Qatar."
+  },
+  {
+   "id": "p2-003",
+   "topic": "sport",
+   "prompt": "Hvor mange spillere er det på banen per lag i fotball?",
+   "answer": "Elleve",
+   "wrong": [
+    "Ti",
+    "Tolv",
+    "Ni"
+   ],
+   "note": "Elleve spillere, inkludert keeperen."
+  },
+  {
+   "id": "p2-004",
+   "topic": "sport",
+   "prompt": "Hvor lang er et maratonløp?",
+   "answer": "42,195 kilometer",
+   "wrong": [
+    "40 kilometer",
+    "45 kilometer",
+    "38,5 kilometer"
+   ],
+   "note": "Distansen ble fastsatt ved OL i London i 1908."
+  },
+  {
+   "id": "p2-005",
+   "topic": "sport",
+   "prompt": "Hvilken norsk skiløper har flest OL-gull i vinterlekene?",
+   "answer": "Marit Bjørgen",
+   "wrong": [
+    "Bjørn Dæhlie",
+    "Ole Einar Bjørndalen",
+    "Johannes Thingnes Bø"
+   ],
+   "note": "Bjørgen har åtte gull, og totalt 15 OL-medaljer."
+  },
+  {
+   "id": "p2-006",
+   "topic": "sport",
+   "prompt": "Hvilken by arrangerte sommer-OL i 2016?",
+   "answer": "Rio de Janeiro",
+   "wrong": [
+    "Tokyo",
+    "London",
+    "Beijing"
+   ],
+   "note": "Det var første gang OL ble arrangert i Sør-Amerika."
+  },
+  {
+   "id": "p2-007",
+   "topic": "sport",
+   "prompt": "Hvilken by arrangerte vinter-OL i 1994?",
+   "answer": "Lillehammer",
+   "wrong": [
+    "Oslo",
+    "Albertville",
+    "Nagano"
+   ],
+   "note": "Lekene i Lillehammer ble ofte omtalt som de beste noensinne."
+  },
+  {
+   "id": "p2-008",
+   "topic": "sport",
+   "prompt": "Hvor mange ringer har det olympiske flagget?",
+   "answer": "Fem",
+   "wrong": [
+    "Fire",
+    "Seks",
+    "Syv"
+   ],
+   "note": "De fem ringene symboliserer verdensdelene."
+  },
+  {
+   "id": "p2-009",
+   "topic": "sport",
+   "prompt": "Hvilket idrettsutstyr bruker man i curling?",
+   "answer": "En stein",
+   "wrong": [
+    "En puck",
+    "En ball",
+    "En kule"
+   ],
+   "note": "Steinene veier rundt 20 kilo."
+  },
+  {
+   "id": "p2-010",
+   "topic": "sport",
+   "prompt": "Hvilken tennisspiller har flest grand slam-titler blant mennene?",
+   "answer": "Novak Djokovic",
+   "wrong": [
+    "Roger Federer",
+    "Rafael Nadal",
+    "Pete Sampras"
+   ],
+   "note": "Djokovic har vunnet 24 grand slam-titler."
+  },
+  {
+   "id": "p2-011",
+   "topic": "sport",
+   "prompt": "Hvilket lag har vunnet flest Champions League-titler?",
+   "answer": "Real Madrid",
+   "wrong": [
+    "AC Milan",
+    "Bayern München",
+    "Liverpool"
+   ],
+   "note": "Real Madrid har vunnet turneringen 15 ganger."
+  },
+  {
+   "id": "p2-012",
+   "topic": "sport",
+   "prompt": "Hva kalles en poengsum på 147 i snooker?",
+   "answer": "Maksimumbreak",
+   "wrong": [
+    "Perfekt runde",
+    "Gullbreak",
+    "Fullt hus"
+   ],
+   "note": "Det oppnås ved å ta alle røde og sorte, deretter alle farger."
+  },
+  {
+   "id": "p2-013",
+   "topic": "sport",
+   "prompt": "I hvilken idrett brukes begrepet «birdie»?",
+   "answer": "Golf",
+   "wrong": [
+    "Tennis",
+    "Badminton",
+    "Cricket"
+   ],
+   "note": "En birdie er ett slag under par på et hull."
+  },
+  {
+   "id": "p2-014",
+   "topic": "sport",
+   "prompt": "Hvor mange poeng gir et touchdown i amerikansk fotball?",
+   "answer": "Seks",
+   "wrong": [
+    "Tre",
+    "Fem",
+    "Sju"
+   ],
+   "note": "Ekstrapoeng kan gi ett eller to poeng i tillegg."
+  },
+  {
+   "id": "p2-015",
+   "topic": "sport",
+   "prompt": "I hvilket land ligger Monza-banen?",
+   "answer": "Italia",
+   "wrong": [
+    "Spania",
+    "Frankrike",
+    "Belgia"
+   ],
+   "note": "Monza kalles «hastighetens tempel»."
+  },
+  {
+   "id": "p2-016",
+   "topic": "sport",
+   "prompt": "Hvilken sjåfør har flest F1-verdensmesterskap sammen med Michael Schumacher?",
+   "answer": "Lewis Hamilton",
+   "wrong": [
+    "Sebastian Vettel",
+    "Ayrton Senna",
+    "Max Verstappen"
+   ],
+   "note": "Begge har sju verdensmesterskap."
+  },
+  {
+   "id": "p2-017",
+   "topic": "sport",
+   "prompt": "Hvilken idrett utøver Ada Hegerberg?",
+   "answer": "Fotball",
+   "wrong": [
+    "Håndball",
+    "Ishockey",
+    "Langrenn"
+   ],
+   "note": "Hegerberg vant den første Ballon d'Or for kvinner i 2018."
+  },
+  {
+   "id": "p2-018",
+   "topic": "sport",
+   "prompt": "Hvor mange spillere er det på banen per lag i håndball, målvakt inkludert?",
+   "answer": "Sju",
+   "wrong": [
+    "Seks",
+    "Åtte",
+    "Fem"
+   ],
+   "note": "Seks utespillere og en målvakt."
+  },
+  {
+   "id": "p2-019",
+   "topic": "sport",
+   "prompt": "Hvilket land arrangerte fotball-VM i 2018?",
+   "answer": "Russland",
+   "wrong": [
+    "Qatar",
+    "Brasil",
+    "Tyskland"
+   ],
+   "note": "Frankrike vant finalen mot Kroatia."
+  },
+  {
+   "id": "p2-020",
+   "topic": "sport",
+   "prompt": "Hva heter den årlige sykkelkonkurransen som avsluttes på Champs-Élysées?",
+   "answer": "Tour de France",
+   "wrong": [
+    "Giro d'Italia",
+    "Vuelta a España",
+    "Paris–Roubaix"
+   ],
+   "note": "Rittet går over tre uker hver juli."
+  },
+  {
+   "id": "p2-021",
+   "topic": "sport",
+   "prompt": "Hvilken idrett er Magnus Carlsen verdensmester i?",
+   "answer": "Sjakk",
+   "wrong": [
+    "Bridge",
+    "Poker",
+    "Go"
+   ],
+   "note": "Carlsen ble verdensmester første gang i 2013."
+  },
+  {
+   "id": "p2-022",
+   "topic": "sport",
+   "prompt": "Hvor mange brikker har hver spiller ved sjakkens start?",
+   "answer": "16",
+   "wrong": [
+    "12",
+    "14",
+    "20"
+   ],
+   "note": "Åtte bønder og åtte offiserer."
+  },
+  {
+   "id": "p2-023",
+   "topic": "sport",
+   "prompt": "Hvem er den raskeste mannen på 100 meter målt med verdensrekord?",
+   "answer": "Usain Bolt",
+   "wrong": [
+    "Carl Lewis",
+    "Tyson Gay",
+    "Justin Gatlin"
+   ],
+   "note": "Bolt løp på 9,58 sekunder i Berlin i 2009."
+  },
+  {
+   "id": "p2-024",
+   "topic": "sport",
+   "prompt": "Hvilken norsk løper har satt verdensrekord på 400 meter hekk?",
+   "answer": "Karsten Warholm",
+   "wrong": [
+    "Jakob Ingebrigtsen",
+    "Sondre Nordstad Moen",
+    "Andreas Almgren"
+   ],
+   "note": "Warholm løp på 45,94 i Tokyo i 2021."
+  },
+  {
+   "id": "p2-025",
+   "topic": "sport",
+   "prompt": "Hvilken norsk friidrettsutøver vant OL-gull i spyd i 1992 og 1996 for Norge?",
+   "answer": "Ingen, Jan Železný var tsjekkisk",
+   "wrong": [
+    "Trine Hattestad",
+    "Andreas Thorkildsen",
+    "Pål Arne Fagernes"
+   ],
+   "note": "Svaret er et hint: spørsmålet bør ikke brukes."
+  },
+  {
+   "id": "p2-026",
+   "topic": "sport",
+   "prompt": "Hva heter Liverpools hjemmebane?",
+   "answer": "Anfield",
+   "wrong": [
+    "Old Trafford",
+    "Goodison Park",
+    "Stamford Bridge"
+   ],
+   "note": "Anfield har plass til rundt 61 000."
+  },
+  {
+   "id": "p2-027",
+   "topic": "sport",
+   "prompt": "Hva heter Barcelonas hjemmebane?",
+   "answer": "Camp Nou",
+   "wrong": [
+    "Santiago Bernabéu",
+    "Mestalla",
+    "Wanda Metropolitano"
+   ],
+   "note": "Stadionet er et av Europas største."
+  },
+  {
+   "id": "p2-028",
+   "topic": "sport",
+   "prompt": "Hvilken norsk fotballspiller scoret mange mål for Manchester City fra 2022?",
+   "answer": "Erling Haaland",
+   "wrong": [
+    "Martin Ødegaard",
+    "Alexander Sørloth",
+    "Ola Solbakken"
+   ],
+   "note": "Haaland scoret 36 ligamål i sin første sesong."
+  },
+  {
+   "id": "p2-029",
+   "topic": "sport",
+   "prompt": "Hvilket norsk lag har vunnet flest seriemesterskap i toppfotball for menn?",
+   "answer": "Rosenborg",
+   "wrong": [
+    "Vålerenga",
+    "Molde",
+    "Brann"
+   ],
+   "note": "Rosenborg vant 13 strake serieseire fra 1992 til 2004."
+  },
+  {
+   "id": "p2-030",
+   "topic": "sport",
+   "prompt": "Hvor mange sett må man vinne for å vinne en tenniskamp for menn i grand slam?",
+   "answer": "Tre",
+   "wrong": [
+    "To",
+    "Fire",
+    "Fem"
+   ],
+   "note": "Beste av fem sett."
+  },
+  {
+   "id": "p2-031",
+   "topic": "sport",
+   "prompt": "I hvilken idrett finnes posisjonen «libero»?",
+   "answer": "Volleyball",
+   "wrong": [
+    "Basketball",
+    "Håndball",
+    "Bandy"
+   ],
+   "note": "Liberoen er en spesialisert forsvarsspiller."
+  },
+  {
+   "id": "p2-032",
+   "topic": "sport",
+   "prompt": "Hvilken idrett kalles «den edle kunst»?",
+   "answer": "Boksing",
+   "wrong": [
+    "Fekting",
+    "Bryting",
+    "Judo"
+   ],
+   "note": "Uttrykket «the noble art» brukes om boksing."
+  },
+  {
+   "id": "p2-033",
+   "topic": "sport",
+   "prompt": "Hvilket land har vunnet flest VM-titler i ishockey for menn?",
+   "answer": "Canada",
+   "wrong": [
+    "Sverige",
+    "Russland",
+    "Finland"
+   ],
+   "note": "Canada har flest gull, med Sovjetunionen like bak."
+  },
+  {
+   "id": "p2-034",
+   "topic": "sport",
+   "prompt": "Hva heter sykkelrittet som går i Italia hver mai?",
+   "answer": "Giro d'Italia",
+   "wrong": [
+    "Tour de France",
+    "Vuelta",
+    "Tirreno–Adriatico"
+   ],
+   "note": "Lederen bærer rosa trøye."
+  },
+  {
+   "id": "p2-035",
+   "topic": "sport",
+   "prompt": "Hvilken norsk langrennsløper har tilnavnet «Dæhlie»?",
+   "answer": "Bjørn Dæhlie",
+   "wrong": [
+    "Petter Northug",
+    "Thomas Alsgaard",
+    "Vegard Ulvang"
+   ],
+   "note": "Dæhlie har åtte OL-gull."
+  },
+  {
+   "id": "p2-036",
+   "topic": "politikk",
+   "prompt": "Hva er hovedstaden i Brasil?",
+   "answer": "Brasília",
+   "wrong": [
+    "Rio de Janeiro",
+    "São Paulo",
+    "Salvador"
+   ],
+   "note": "Brasília ble bygget og innviet i 1960."
+  },
+  {
+   "id": "p2-037",
+   "topic": "politikk",
+   "prompt": "Hva er hovedstaden i Tyrkia?",
+   "answer": "Ankara",
+   "wrong": [
+    "Istanbul",
+    "Izmir",
+    "Bursa"
+   ],
+   "note": "Ankara ble hovedstad i 1923."
+  },
+  {
+   "id": "p2-038",
+   "topic": "politikk",
+   "prompt": "Hva er hovedstaden i Sveits?",
+   "answer": "Bern",
+   "wrong": [
+    "Zürich",
+    "Genève",
+    "Basel"
+   ],
+   "note": "Bern er den føderale byen, uten formelt status som hovedstad."
+  },
+  {
+   "id": "p2-039",
+   "topic": "politikk",
+   "prompt": "Hvilket år ble Norge uavhengig av Sverige?",
+   "answer": "1905",
+   "wrong": [
+    "1814",
+    "1920",
+    "1945"
+   ],
+   "note": "Unionen ble oppløst 7. juni 1905."
+  },
+  {
+   "id": "p2-040",
+   "topic": "politikk",
+   "prompt": "Hvilket år ble Norges grunnlov vedtatt?",
+   "answer": "1814",
+   "wrong": [
+    "1905",
+    "1884",
+    "1850"
+   ],
+   "note": "Grunnloven ble vedtatt på Eidsvoll 17. mai 1814."
+  },
+  {
+   "id": "p2-041",
+   "topic": "politikk",
+   "prompt": "Hvilket år falt Berlinmuren?",
+   "answer": "1989",
+   "wrong": [
+    "1961",
+    "1991",
+    "1979"
+   ],
+   "note": "Muren falt 9. november."
+  },
+  {
+   "id": "p2-042",
+   "topic": "politikk",
+   "prompt": "Hvem var Norges første kvinnelige statsminister?",
+   "answer": "Gro Harlem Brundtland",
+   "wrong": [
+    "Erna Solberg",
+    "Kåre Willoch",
+    "Jens Stoltenberg"
+   ],
+   "note": "Hun ble statsminister første gang i 1981."
+  },
+  {
+   "id": "p2-043",
+   "topic": "politikk",
+   "prompt": "Hva heter FNs hovedkvarter-by?",
+   "answer": "New York",
+   "wrong": [
+    "Genève",
+    "Haag",
+    "Brussel"
+   ],
+   "note": "FN har også store kontorer i Genève og Wien."
+  },
+  {
+   "id": "p2-044",
+   "topic": "politikk",
+   "prompt": "Hvor mange medlemsland har EU etter Brexit?",
+   "answer": "27",
+   "wrong": [
+    "28",
+    "25",
+    "30"
+   ],
+   "note": "Storbritannia forlot EU 31. januar 2020."
+  },
+  {
+   "id": "p2-045",
+   "topic": "politikk",
+   "prompt": "Hvilket land er ikke medlem av EU?",
+   "answer": "Norge",
+   "wrong": [
+    "Danmark",
+    "Sverige",
+    "Finland"
+   ],
+   "note": "Norge er med i EØS, men ikke EU."
+  },
+  {
+   "id": "p2-046",
+   "topic": "politikk",
+   "prompt": "Hva heter Storbritannias parlament-bygning?",
+   "answer": "Westminster-palasset",
+   "wrong": [
+    "Buckingham Palace",
+    "Windsor Castle",
+    "Downing Street"
+   ],
+   "note": "Der ligger Big Ben-tårnet."
+  },
+  {
+   "id": "p2-047",
+   "topic": "politikk",
+   "prompt": "Hvilken by ligger EU-parlamentet formelt i?",
+   "answer": "Strasbourg",
+   "wrong": [
+    "Brussel",
+    "Luxembourg",
+    "Paris"
+   ],
+   "note": "Parlamentet holder også møter i Brussel."
+  },
+  {
+   "id": "p2-048",
+   "topic": "politikk",
+   "prompt": "Hva heter Tysklands parlament?",
+   "answer": "Bundestag",
+   "wrong": [
+    "Reichstag",
+    "Landtag",
+    "Duma"
+   ],
+   "note": "Det holder til i Reichstag-bygningen i Berlin."
+  },
+  {
+   "id": "p2-049",
+   "topic": "politikk",
+   "prompt": "Hva heter Russlands parlament?",
+   "answer": "Dumaen",
+   "wrong": [
+    "Knesset",
+    "Cortes",
+    "Sejm"
+   ],
+   "note": "Underhuset heter Statsdumaen."
+  },
+  {
+   "id": "p2-050",
+   "topic": "politikk",
+   "prompt": "Hvilket år ble Sovjetunionen oppløst?",
+   "answer": "1991",
+   "wrong": [
+    "1989",
+    "1985",
+    "1993"
+   ],
+   "note": "Unionen opphørte 26. desember 1991."
+  },
+  {
+   "id": "p2-051",
+   "topic": "politikk",
+   "prompt": "Hvem var USAs president da USA landet på månen i 1969?",
+   "answer": "Richard Nixon",
+   "wrong": [
+    "John F. Kennedy",
+    "Lyndon B. Johnson",
+    "Gerald Ford"
+   ],
+   "note": "Nixon tiltrådte i januar 1969."
+  },
+  {
+   "id": "p2-052",
+   "topic": "politikk",
+   "prompt": "Hvem var Sør-Afrikas første svarte president?",
+   "answer": "Nelson Mandela",
+   "wrong": [
+    "Desmond Tutu",
+    "Thabo Mbeki",
+    "Jacob Zuma"
+   ],
+   "note": "Mandela ble president i 1994."
+  },
+  {
+   "id": "p2-053",
+   "topic": "politikk",
+   "prompt": "Hvilken komité deler ut Nobels fredspris?",
+   "answer": "Den norske Nobelkomité",
+   "wrong": [
+    "FN",
+    "Stortinget",
+    "Kongen i statsråd"
+   ],
+   "note": "Prisen deles ut i Oslo 10. desember."
+  },
+  {
+   "id": "p2-054",
+   "topic": "politikk",
+   "prompt": "Hvem fikk Nobels fredspris i 2022 sammen med organisasjoner fra Ukraina og Russland?",
+   "answer": "Ales Bjaljatski",
+   "wrong": [
+    "Aleksej Navalnyj",
+    "Volodymyr Zelenskyj",
+    "Svetlana Tsikhanovskaja"
+   ],
+   "note": "Prisen gikk også til Memorial og Center for Civil Liberties."
+  },
+  {
+   "id": "p2-055",
+   "topic": "politikk",
+   "prompt": "Hva er det norske parlamentet kalt?",
+   "answer": "Stortinget",
+   "wrong": [
+    "Altinget",
+    "Folketinget",
+    "Riksdagen"
+   ],
+   "note": "Stortinget har 169 representanter."
+  },
+  {
+   "id": "p2-056",
+   "topic": "politikk",
+   "prompt": "Hvor mange representanter har Stortinget?",
+   "answer": "169",
+   "wrong": [
+    "150",
+    "165",
+    "175"
+   ],
+   "note": "Antallet økte fra 165 til 169 i 2005."
+  },
+  {
+   "id": "p2-057",
+   "topic": "politikk",
+   "prompt": "Hvilket land har byen Reykjavik som hovedstad?",
+   "answer": "Island",
+   "wrong": [
+    "Grønland",
+    "Færøyene",
+    "Norge"
+   ],
+   "note": "Reykjavik er verdens nordligste hovedstad for en selvstendig stat."
+  },
+  {
+   "id": "p2-058",
+   "topic": "politikk",
+   "prompt": "Hva heter Japans hovedstad?",
+   "answer": "Tokyo",
+   "wrong": [
+    "Kyoto",
+    "Osaka",
+    "Hiroshima"
+   ],
+   "note": "Kyoto var hovedstad frem til 1868."
+  },
+  {
+   "id": "p2-059",
+   "topic": "politikk",
+   "prompt": "Hva heter Egypts hovedstad?",
+   "answer": "Kairo",
+   "wrong": [
+    "Alexandria",
+    "Luxor",
+    "Giza"
+   ],
+   "note": "Kairo ligger ved Nilen."
+  },
+  {
+   "id": "p2-060",
+   "topic": "politikk",
+   "prompt": "Hva heter Argentinas hovedstad?",
+   "answer": "Buenos Aires",
+   "wrong": [
+    "Santiago",
+    "Lima",
+    "Montevideo"
+   ],
+   "note": "Byen ligger ved Río de la Plata."
+  },
+  {
+   "id": "p2-061",
+   "topic": "politikk",
+   "prompt": "Hvilket hav ligger mellom Europa og Amerika?",
+   "answer": "Atlanterhavet",
+   "wrong": [
+    "Stillehavet",
+    "Det indiske hav",
+    "Nordishavet"
+   ],
+   "note": "Atlanterhavet er verdens nest største hav."
+  },
+  {
+   "id": "p2-062",
+   "topic": "kunst",
+   "prompt": "Hvilket museum viser «Skrik» i Oslo i dag?",
+   "answer": "Munchmuseet",
+   "wrong": [
+    "Astrup Fearnley-museet",
+    "Nasjonalmuseet bare",
+    "Vigelandsmuseet"
+   ],
+   "note": "Både Munchmuseet og Nasjonalmuseet eier versjoner."
+  },
+  {
+   "id": "p2-063",
+   "topic": "kunst",
+   "prompt": "Hvem skapte Vigelandsparken i Oslo?",
+   "answer": "Gustav Vigeland",
+   "wrong": [
+    "Stephan Sinding",
+    "Emanuel Vigeland",
+    "Nils Aas"
+   ],
+   "note": "Parken inneholder over 200 skulpturer."
+  },
+  {
+   "id": "p2-064",
+   "topic": "kunst",
+   "prompt": "Hvilken kunstner er kjent for å male smeltende klokker?",
+   "answer": "Salvador Dalí",
+   "wrong": [
+    "René Magritte",
+    "Max Ernst",
+    "Marc Chagall"
+   ],
+   "note": "Maleriet heter «Minnets vedvaring»."
+  },
+  {
+   "id": "p2-065",
+   "topic": "kunst",
+   "prompt": "Hvem malte «Kysset» i 1908?",
+   "answer": "Gustav Klimt",
+   "wrong": [
+    "Egon Schiele",
+    "Edvard Munch",
+    "Henri de Toulouse-Lautrec"
+   ],
+   "note": "Det er et av Klimts mest kjente verk."
+  },
+  {
+   "id": "p2-066",
+   "topic": "kunst",
+   "prompt": "Hvem malte «Pikene fra Avignon»?",
+   "answer": "Pablo Picasso",
+   "wrong": [
+    "Georges Braque",
+    "Paul Gauguin",
+    "Henri Rousseau"
+   ],
+   "note": "Verket regnes som en milepæl for kubismen."
+  },
+  {
+   "id": "p2-067",
+   "topic": "kunst",
+   "prompt": "Hvem malte «Perlørepikken»?",
+   "answer": "Johannes Vermeer",
+   "wrong": [
+    "Rembrandt",
+    "Frans Hals",
+    "Jan Steen"
+   ],
+   "note": "Vermeer var nederlandsk og malte på 1600-tallet."
+  },
+  {
+   "id": "p2-068",
+   "topic": "kunst",
+   "prompt": "Hvem malte «Nattevakten»?",
+   "answer": "Rembrandt",
+   "wrong": [
+    "Vermeer",
+    "Rubens",
+    "Van Dyck"
+   ],
+   "note": "Maleriet henger på Rijksmuseum i Amsterdam."
+  },
+  {
+   "id": "p2-069",
+   "topic": "kunst",
+   "prompt": "Hva heter kunstretningen Claude Monet er kjent for?",
+   "answer": "Impresjonismen",
+   "wrong": [
+    "Kubismen",
+    "Surrealismen",
+    "Ekspresjonismen"
+   ],
+   "note": "Navnet kommer fra maleriet «Impresjon, soloppgang»."
+  },
+  {
+   "id": "p2-070",
+   "topic": "kunst",
+   "prompt": "Hvilket museum ligger i Bilbao og ble tegnet av Frank Gehry?",
+   "answer": "Guggenheim",
+   "wrong": [
+    "Prado",
+    "Louvre",
+    "Tate Modern"
+   ],
+   "note": "Museet åpnet i 1997."
+  },
+  {
+   "id": "p2-071",
+   "topic": "kunst",
+   "prompt": "Hva heter det store kunstmuseet i Madrid?",
+   "answer": "Prado",
+   "wrong": [
+    "Reina Sofía",
+    "Louvre",
+    "Uffizi"
+   ],
+   "note": "Prado har blant annet verk av Goya og Velázquez."
+  },
+  {
+   "id": "p2-072",
+   "topic": "kunst",
+   "prompt": "Hvilket museum ligger i Firenze og har verk av Botticelli?",
+   "answer": "Uffizi",
+   "wrong": [
+    "Prado",
+    "Orsay",
+    "Hermitage"
+   ],
+   "note": "«Venus' fødsel» henger der."
+  },
+  {
+   "id": "p2-073",
+   "topic": "kunst",
+   "prompt": "Hva heter Russlands berømte kunstmuseum i St. Petersburg?",
+   "answer": "Eremitasjen",
+   "wrong": [
+    "Tretjakov",
+    "Puskin",
+    "Kreml"
+   ],
+   "note": "Museet holder til i Vinterpalasset."
+  },
+  {
+   "id": "p2-074",
+   "topic": "kunst",
+   "prompt": "Hvem skrev romanen «Sult»?",
+   "answer": "Knut Hamsun",
+   "wrong": [
+    "Henrik Ibsen",
+    "Sigrid Undset",
+    "Alexander Kielland"
+   ],
+   "note": "Hamsun fikk Nobelprisen i litteratur i 1920."
+  },
+  {
+   "id": "p2-075",
+   "topic": "kunst",
+   "prompt": "Hvem skrev skuespillet «Et dukkehjem»?",
+   "answer": "Henrik Ibsen",
+   "wrong": [
+    "Bjørnstjerne Bjørnson",
+    "August Strindberg",
+    "Knut Hamsun"
+   ],
+   "note": "Stykket hadde premiere i 1879."
+  },
+  {
+   "id": "p2-076",
+   "topic": "kunst",
+   "prompt": "Hvem skrev «Sofies verden»?",
+   "answer": "Jostein Gaarder",
+   "wrong": [
+    "Roald Dahl",
+    "Erlend Loe",
+    "Lars Saabye Christensen"
+   ],
+   "note": "Boken kom ut i 1991."
+  },
+  {
+   "id": "p2-077",
+   "topic": "kunst",
+   "prompt": "Hvem skrev «Hobbiten»?",
+   "answer": "J.R.R. Tolkien",
+   "wrong": [
+    "C.S. Lewis",
+    "George R.R. Martin",
+    "Terry Pratchett"
+   ],
+   "note": "Boken kom ut i 1937."
+  },
+  {
+   "id": "p2-078",
+   "topic": "kunst",
+   "prompt": "Hvem skrev «Krig og fred»?",
+   "answer": "Lev Tolstoj",
+   "wrong": [
+    "Fjodor Dostojevskij",
+    "Anton Tsjekhov",
+    "Nikolaj Gogol"
+   ],
+   "note": "Romanen kom ut i 1869."
+  },
+  {
+   "id": "p2-079",
+   "topic": "kunst",
+   "prompt": "Hvem skrev «Don Quijote»?",
+   "answer": "Miguel de Cervantes",
+   "wrong": [
+    "Federico García Lorca",
+    "Gabriel García Márquez",
+    "Lope de Vega"
+   ],
+   "note": "Første del kom i 1605."
+  },
+  {
+   "id": "p2-080",
+   "topic": "kunst",
+   "prompt": "Hvem skrev «Hundre år med ensomhet»?",
+   "answer": "Gabriel García Márquez",
+   "wrong": [
+    "Mario Vargas Llosa",
+    "Jorge Luis Borges",
+    "Isabel Allende"
+   ],
+   "note": "Boken kom ut i 1967."
+  },
+  {
+   "id": "p2-081",
+   "topic": "kunst",
+   "prompt": "Hvem regisserte filmen «Jaws» fra 1975?",
+   "answer": "Steven Spielberg",
+   "wrong": [
+    "George Lucas",
+    "Francis Ford Coppola",
+    "Martin Scorsese"
+   ],
+   "note": "Filmen regnes som den første sommerblockbusteren."
+  },
+  {
+   "id": "p2-082",
+   "topic": "kunst",
+   "prompt": "Hvem regisserte «Pulp Fiction»?",
+   "answer": "Quentin Tarantino",
+   "wrong": [
+    "Martin Scorsese",
+    "David Fincher",
+    "Guy Ritchie"
+   ],
+   "note": "Filmen vant Gullpalmen i Cannes i 1994."
+  },
+  {
+   "id": "p2-083",
+   "topic": "kunst",
+   "prompt": "Hva heter filmen om skipet som sank i 1912 med Leonardo DiCaprio og Kate Winslet?",
+   "answer": "Titanic",
+   "wrong": [
+    "Poseidon",
+    "Pearl Harbor",
+    "Atlantis"
+   ],
+   "note": "Filmen kom ut i 1997."
+  },
+  {
+   "id": "p2-084",
+   "topic": "kunst",
+   "prompt": "Hvem komponerte «Peer Gynt»-musikken?",
+   "answer": "Edvard Grieg",
+   "wrong": [
+    "Jean Sibelius",
+    "Carl Nielsen",
+    "Johan Svendsen"
+   ],
+   "note": "Musikken ble skrevet til Ibsens skuespill."
+  },
+  {
+   "id": "p2-085",
+   "topic": "kunst",
+   "prompt": "Hvem komponerte symfoni nr. 5, kalt «Skjebnesymfonien»?",
+   "answer": "Ludwig van Beethoven",
+   "wrong": [
+    "Wolfgang Amadeus Mozart",
+    "Johann Sebastian Bach",
+    "Joseph Haydn"
+   ],
+   "note": "Det er hans femte symfoni."
+  },
+  {
+   "id": "p2-086",
+   "topic": "kunst",
+   "prompt": "Hvem komponerte «Svanesjøen»?",
+   "answer": "Pjotr Tsjajkovskij",
+   "wrong": [
+    "Sergej Rakhmaninov",
+    "Igor Stravinskij",
+    "Dmitrij Sjostakovitsj"
+   ],
+   "note": "Balletten hadde premiere i 1877."
+  },
+  {
+   "id": "p2-087",
+   "topic": "kunst",
+   "prompt": "Hvem komponerte «Fire årstider»?",
+   "answer": "Antonio Vivaldi",
+   "wrong": [
+    "Bach",
+    "Händel",
+    "Corelli"
+   ],
+   "note": "Verkene er fire fiolinkonserter."
+  },
+  {
+   "id": "p2-088",
+   "topic": "kunst",
+   "prompt": "Hva heter operahuset i Oslo som åpnet i 2008?",
+   "answer": "Operahuset i Bjørvika",
+   "wrong": [
+    "Folketeateret",
+    "Det Norske Teatret",
+    "Nationaltheatret"
+   ],
+   "note": "Taket er en promenade med utsikt over fjorden."
+  },
+  {
+   "id": "p2-089",
+   "topic": "kunst",
+   "prompt": "Hvem tegnet Operahuset i Oslo?",
+   "answer": "Snøhetta",
+   "wrong": [
+    "Arne Korsmo",
+    "Sverre Fehn",
+    "Erik Møller"
+   ],
+   "note": "Snøhetta vant arkitektkonkurransen i 2000."
+  },
+  {
+   "id": "p2-090",
+   "topic": "diverse",
+   "prompt": "Hvor mange fargede striper har et regnbueflagg?",
+   "answer": "Seks",
+   "wrong": [
+    "Fem",
+    "Sju",
+    "Åtte"
+   ],
+   "note": "Moderne pride-flagg har seks striper."
+  },
+  {
+   "id": "p2-091",
+   "topic": "diverse",
+   "prompt": "Hvilken planet er den største i solsystemet?",
+   "answer": "Jupiter",
+   "wrong": [
+    "Saturn",
+    "Neptun",
+    "Uranus"
+   ],
+   "note": "Jupiter har over 90 kjente måner."
+  },
+  {
+   "id": "p2-092",
+   "topic": "diverse",
+   "prompt": "Hvilket land har flest innbyggere i verden?",
+   "answer": "India",
+   "wrong": [
+    "Kina",
+    "USA",
+    "Indonesia"
+   ],
+   "note": "India passerte Kina i 2023."
+  },
+  {
+   "id": "p2-093",
+   "topic": "diverse",
+   "prompt": "Hvilket er verdens største land etter areal?",
+   "answer": "Russland",
+   "wrong": [
+    "Canada",
+    "Kina",
+    "USA"
+   ],
+   "note": "Russland dekker over 17 millioner kvadratkilometer."
+  },
+  {
+   "id": "p2-094",
+   "topic": "diverse",
+   "prompt": "Hva heter verdens høyeste fjell?",
+   "answer": "Mount Everest",
+   "wrong": [
+    "K2",
+    "Kangchenjunga",
+    "Lhotse"
+   ],
+   "note": "Fjellet er 8 849 meter høyt."
+  },
+  {
+   "id": "p2-095",
+   "topic": "diverse",
+   "prompt": "Hvilken elv regnes ofte som verdens lengste?",
+   "answer": "Nilen",
+   "wrong": [
+    "Amazonas",
+    "Yangtze",
+    "Mississippi"
+   ],
+   "note": "Amazonas og Nilen blir begge ofte nevnt."
+  },
+  {
+   "id": "p2-096",
+   "topic": "diverse",
+   "prompt": "Hvor mange kontinenter regnes det normalt med?",
+   "answer": "Sju",
+   "wrong": [
+    "Fem",
+    "Seks",
+    "Åtte"
+   ],
+   "note": "Afrika, Antarktis, Asia, Europa, Nord-Amerika, Oseania og Sør-Amerika."
+  },
+  {
+   "id": "p2-097",
+   "topic": "diverse",
+   "prompt": "Hva heter Norges høyeste fjell?",
+   "answer": "Galdhøpiggen",
+   "wrong": [
+    "Glittertind",
+    "Snøhetta",
+    "Store Skagastølstind"
+   ],
+   "note": "Galdhøpiggen er 2 469 meter høyt."
+  },
+  {
+   "id": "p2-098",
+   "topic": "diverse",
+   "prompt": "Hvem oppfant telefonen, ifølge de fleste kilder?",
+   "answer": "Alexander Graham Bell",
+   "wrong": [
+    "Thomas Edison",
+    "Nikola Tesla",
+    "Guglielmo Marconi"
+   ],
+   "note": "Bell fikk patent i 1876."
+  },
+  {
+   "id": "p2-099",
+   "topic": "diverse",
+   "prompt": "Hva kalles den største ørkenen i Afrika?",
+   "answer": "Sahara",
+   "wrong": [
+    "Kalahari",
+    "Gobi",
+    "Namib"
+   ],
+   "note": "Sahara dekker nesten hele Nord-Afrika."
+  },
+  {
+   "id": "p2-100",
+   "topic": "diverse",
+   "prompt": "Hvilket språk har flest morsmålstalere?",
+   "answer": "Mandarin",
+   "wrong": [
+    "Engelsk",
+    "Spansk",
+    "Hindi"
+   ],
+   "note": "Over en milliard snakker en kinesisk variant."
+  },
+  {
+   "id": "p2-101",
+   "topic": "diverse",
+   "prompt": "Hva er hovedingrediensen i guacamole?",
+   "answer": "Avokado",
+   "wrong": [
+    "Tomat",
+    "Agurk",
+    "Lime"
+   ],
+   "note": "Retten kommer fra Mexico."
+  },
+  {
+   "id": "p2-102",
+   "topic": "diverse",
+   "prompt": "Hvilket land stammer pizza fra?",
+   "answer": "Italia",
+   "wrong": [
+    "Hellas",
+    "Spania",
+    "Frankrike"
+   ],
+   "note": "Pizza Napoletana kommer fra Napoli."
+  },
+  {
+   "id": "p2-103",
+   "topic": "diverse",
+   "prompt": "Hva heter hovedstaden i Frankrike?",
+   "answer": "Paris",
+   "wrong": [
+    "Lyon",
+    "Marseille",
+    "Nice"
+   ],
+   "note": "Paris ligger ved Seinen."
+  },
+  {
+   "id": "p2-104",
+   "topic": "diverse",
+   "prompt": "Hva heter planeten som kalles den røde planeten?",
+   "answer": "Mars",
+   "wrong": [
+    "Venus",
+    "Jupiter",
+    "Merkur"
+   ],
+   "note": "Fargen kommer fra jernoksid på overflaten."
+  },
+  {
+   "id": "p2-105",
+   "topic": "diverse",
+   "prompt": "Hva heter verdens mest solgte videospill-serie?",
+   "answer": "Mario",
+   "wrong": [
+    "Pokémon",
+    "Tetris",
+    "FIFA"
+   ],
+   "note": "Mario-serien har solgt over 800 millioner spill."
+  },
+  {
+   "id": "p2-106",
+   "topic": "diverse",
+   "prompt": "Hvilken fugl er Norges nasjonalfugl?",
+   "answer": "Fossekall",
+   "wrong": [
+    "Ravn",
+    "Havørn",
+    "Lom"
+   ],
+   "note": "Fossekallen kan gå under vann."
+  },
+  {
+   "id": "p2-107",
+   "topic": "diverse",
+   "prompt": "Hva heter hovedstaden i Spania?",
+   "answer": "Madrid",
+   "wrong": [
+    "Barcelona",
+    "Valencia",
+    "Sevilla"
+   ],
+   "note": "Madrid ligger midt i landet."
+  },
+  {
+   "id": "p2-108",
+   "topic": "diverse",
+   "prompt": "Hvor mange spillere har et lag i basketball på banen?",
+   "answer": "Fem",
+   "wrong": [
+    "Seks",
+    "Sju",
+    "Fire"
+   ],
+   "note": "Hvert lag har fem spillere på banen."
+  },
+  {
+   "id": "p2-109",
+   "topic": "diverse",
+   "prompt": "Hva er det største pattedyret i verden?",
+   "answer": "Blåhval",
+   "wrong": [
+    "Elefant",
+    "Gråhval",
+    "Spermhval"
+   ],
+   "note": "Blåhvalen kan bli over 30 meter lang."
+  },
+  {
+   "id": "p2-110",
+   "topic": "diverse",
+   "prompt": "Hva heter det høyeste vannfallet i verden?",
+   "answer": "Angel Falls",
+   "wrong": [
+    "Niagara",
+    "Victoria",
+    "Gullfoss"
+   ],
+   "note": "Det ligger i Venezuela og er 979 meter høyt."
+  },
+  {
+   "id": "p2-111",
+   "topic": "diverse",
+   "prompt": "Hvilket album regnes som det mest solgte noensinne?",
+   "answer": "Thriller",
+   "wrong": [
+    "Back in Black",
+    "The Dark Side of the Moon",
+    "Rumours"
+   ],
+   "note": "Michael Jacksons album kom i 1982."
+  },
+  {
+   "id": "p2-112",
+   "topic": "sport",
+   "prompt": "Hvilken skøyteløper tok tre gull under vinter-OL i Oslo i 1952?",
+   "answer": "Hjalmar Andersen",
+   "wrong": [
+    "Johann Olav Koss",
+    "Oscar Mathisen",
+    "Knut Johannesen"
+   ],
+   "note": "Han ble kalt «Hjallis»."
+  },
+  {
+   "id": "p2-113",
+   "topic": "sport",
+   "prompt": "Hvilket land vant håndball-VM for kvinner i 2023?",
+   "answer": "Norge",
+   "wrong": [
+    "Frankrike",
+    "Danmark",
+    "Sverige"
+   ],
+   "note": "Norge vant VM-gull for kvinner i 2023, mens Danmark tok sølv."
+  },
+  {
+   "id": "p2-114",
+   "topic": "sport",
+   "prompt": "Hva kalles en rett som gir tre poeng i basketball?",
+   "answer": "Trepoeng",
+   "wrong": [
+    "Frikast",
+    "Dunk",
+    "Layup"
+   ],
+   "note": "Skuddet tas bak trepoengslinjen."
+  },
+  {
+   "id": "p2-115",
+   "topic": "sport",
+   "prompt": "Hvor mange spillere er det på et ishockeylag på isen, målvakt inkludert?",
+   "answer": "Seks",
+   "wrong": [
+    "Fem",
+    "Sju",
+    "Åtte"
+   ],
+   "note": "Fem utespillere og en målvakt."
+  },
+  {
+   "id": "p2-116",
+   "topic": "sport",
+   "prompt": "Hvilket land vant fotball-VM for kvinner i 2023?",
+   "answer": "Spania",
+   "wrong": [
+    "England",
+    "Sverige",
+    "Tyskland"
+   ],
+   "note": "Spania slo England 1–0 i finalen."
+  },
+  {
+   "id": "p2-117",
+   "topic": "sport",
+   "prompt": "I hvilken idrett deles det ut «Stanley Cup»?",
+   "answer": "Ishockey",
+   "wrong": [
+    "Basketball",
+    "Baseball",
+    "Amerikansk fotball"
+   ],
+   "note": "Trofeet deles ut i NHL."
+  },
+  {
+   "id": "p2-118",
+   "topic": "sport",
+   "prompt": "Hvilken norsk skiskytter har åtte OL-gull?",
+   "answer": "Ole Einar Bjørndalen",
+   "wrong": [
+    "Emil Hegle Svendsen",
+    "Tarjei Bø",
+    "Halvard Hanevold"
+   ],
+   "note": "Bjørndalen har åtte OL-gull."
+  },
+  {
+   "id": "p2-119",
+   "topic": "sport",
+   "prompt": "Hvilken by arrangerte sommer-OL i 2012?",
+   "answer": "London",
+   "wrong": [
+    "Beijing",
+    "Paris",
+    "Athen"
+   ],
+   "note": "London var første by som har arrangert OL tre ganger."
+  },
+  {
+   "id": "p2-120",
+   "topic": "sport",
+   "prompt": "Hvilken by arrangerer sommer-OL i 2028?",
+   "answer": "Los Angeles",
+   "wrong": [
+    "Brisbane",
+    "Paris",
+    "Tokyo"
+   ],
+   "note": "Brisbane arrangerer i 2032."
+  },
+  {
+   "id": "p2-121",
+   "topic": "sport",
+   "prompt": "Hvilket land arrangerte vinter-OL i 2022?",
+   "answer": "Kina",
+   "wrong": [
+    "Sør-Korea",
+    "Japan",
+    "Russland"
+   ],
+   "note": "Lekene ble holdt i Beijing."
+  },
+  {
+   "id": "p2-122",
+   "topic": "sport",
+   "prompt": "Hvor lang er en standard fotballkamp uten ekstraomganger?",
+   "answer": "90 minutter",
+   "wrong": [
+    "80 minutter",
+    "100 minutter",
+    "120 minutter"
+   ],
+   "note": "To omganger på 45 minutter."
+  },
+  {
+   "id": "p2-123",
+   "topic": "politikk",
+   "prompt": "Hva er hovedstaden i Polen?",
+   "answer": "Warszawa",
+   "wrong": [
+    "Kraków",
+    "Gdańsk",
+    "Poznań"
+   ],
+   "note": "Warszawa ligger ved Vistula."
+  },
+  {
+   "id": "p2-124",
+   "topic": "politikk",
+   "prompt": "Hva er hovedstaden i Portugal?",
+   "answer": "Lisboa",
+   "wrong": [
+    "Porto",
+    "Faro",
+    "Coimbra"
+   ],
+   "note": "Lisboa ligger ved Tejo-elven."
+  },
+  {
+   "id": "p2-125",
+   "topic": "politikk",
+   "prompt": "Hva er hovedstaden i Hellas?",
+   "answer": "Athen",
+   "wrong": [
+    "Thessaloniki",
+    "Patras",
+    "Heraklion"
+   ],
+   "note": "Athen er over 3 000 år gammel."
+  },
+  {
+   "id": "p2-126",
+   "topic": "politikk",
+   "prompt": "Hva er hovedstaden i Mexico?",
+   "answer": "Mexico by",
+   "wrong": [
+    "Guadalajara",
+    "Cancún",
+    "Monterrey"
+   ],
+   "note": "Byen ligger høyt oppe på en fjellslette."
+  },
+  {
+   "id": "p2-127",
+   "topic": "politikk",
+   "prompt": "Hva er hovedstaden i Kenya?",
+   "answer": "Nairobi",
+   "wrong": [
+    "Mombasa",
+    "Kisumu",
+    "Kampala"
+   ],
+   "note": "Nairobi er Øst-Afrikas største by."
+  },
+  {
+   "id": "p2-128",
+   "topic": "politikk",
+   "prompt": "Hvilket land i Europa har flest innbyggere?",
+   "answer": "Russland",
+   "wrong": [
+    "Tyskland",
+    "Frankrike",
+    "Storbritannia"
+   ],
+   "note": "Russland regnes med sin europeiske del."
+  },
+  {
+   "id": "p2-129",
+   "topic": "politikk",
+   "prompt": "Hvilket land er Vatikanstaten omgitt av?",
+   "answer": "Italia",
+   "wrong": [
+    "Sveits",
+    "Frankrike",
+    "Østerrike"
+   ],
+   "note": "Vatikanet ligger inne i Roma."
+  },
+  {
+   "id": "p2-130",
+   "topic": "politikk",
+   "prompt": "Hvem var Norges konge i 2024?",
+   "answer": "Harald V",
+   "wrong": [
+    "Olav V",
+    "Haakon VII",
+    "Haakon Magnus"
+   ],
+   "note": "Harald ble konge i 1991."
+  },
+  {
+   "id": "p2-131",
+   "topic": "politikk",
+   "prompt": "Hva heter Norges kronprins?",
+   "answer": "Haakon Magnus",
+   "wrong": [
+    "Sverre Magnus",
+    "Marius",
+    "Ingrid Alexandra"
+   ],
+   "note": "Han ble født i 1973."
+  },
+  {
+   "id": "p2-132",
+   "topic": "politikk",
+   "prompt": "Hva heter parlamentet i Danmark?",
+   "answer": "Folketinget",
+   "wrong": [
+    "Riksdagen",
+    "Stortinget",
+    "Eduskunta"
+   ],
+   "note": "Det holder til på Christiansborg."
+  },
+  {
+   "id": "p2-133",
+   "topic": "kunst",
+   "prompt": "Hvem skrev «Pippi Langstrømpe»?",
+   "answer": "Astrid Lindgren",
+   "wrong": [
+    "Tove Jansson",
+    "Thorbjørn Egner",
+    "Roald Dahl"
+   ],
+   "note": "Boken kom ut i 1945."
+  },
+  {
+   "id": "p2-134",
+   "topic": "kunst",
+   "prompt": "Hvem skrev bøkene om Mumitrollene?",
+   "answer": "Tove Jansson",
+   "wrong": [
+    "Astrid Lindgren",
+    "Selma Lagerlöf",
+    "Anne-Cath. Vestly"
+   ],
+   "note": "Jansson var finlandssvensk."
+  },
+  {
+   "id": "p2-135",
+   "topic": "kunst",
+   "prompt": "Hvem skrev «Kardemommeby»?",
+   "answer": "Thorbjørn Egner",
+   "wrong": [
+    "Alf Prøysen",
+    "Kjell Aukrust",
+    "Jo Nesbø"
+   ],
+   "note": "Egner skrev også «Folk og røvere i Kardemomme by»."
+  },
+  {
+   "id": "p2-136",
+   "topic": "kunst",
+   "prompt": "Hvilken norsk forfatter er kjent for bøkene om Harry Hole?",
+   "answer": "Jo Nesbø",
+   "wrong": [
+    "Karin Fossum",
+    "Jørn Lier Horst",
+    "Anne Holt"
+   ],
+   "note": "Første bok om Harry Hole kom i 1997."
+  },
+  {
+   "id": "p2-137",
+   "topic": "kunst",
+   "prompt": "Hvilken anonym gatekunstner fra Bristol står bak «Girl with Balloon»?",
+   "answer": "Banksy",
+   "wrong": [
+    "Shepard Fairey",
+    "Keith Haring",
+    "Jean-Michel Basquiat"
+   ],
+   "note": "Verket ble delvis makulert etter en auksjon i 2018."
+  },
+  {
+   "id": "p2-138",
+   "topic": "kunst",
+   "prompt": "Hvilken engelsk dramatiker skrev «Hamlet»?",
+   "answer": "William Shakespeare",
+   "wrong": [
+    "Christopher Marlowe",
+    "Oscar Wilde",
+    "Ben Jonson"
+   ],
+   "note": "Stykket stammer fra rundt 1600."
+  },
+  {
+   "id": "p2-139",
+   "topic": "diverse",
+   "prompt": "Hva heter planeten med ringer?",
+   "answer": "Saturn",
+   "wrong": [
+    "Jupiter",
+    "Neptun",
+    "Mars"
+   ],
+   "note": "Saturns ringer består hovedsakelig av is."
+  },
+  {
+   "id": "p2-140",
+   "topic": "diverse",
+   "prompt": "Hvor mange minutter er det i en time?",
+   "answer": "60",
+   "wrong": [
+    "50",
+    "100",
+    "90"
+   ],
+   "note": "En time har 60 minutter."
+  },
+  {
+   "id": "p2-141",
+   "topic": "diverse",
+   "prompt": "Hva heter verdens største øy?",
+   "answer": "Grønland",
+   "wrong": [
+    "Madagaskar",
+    "Borneo",
+    "Island"
+   ],
+   "note": "Grønland er en selvstyrt del av Danmark."
+  },
+  {
+   "id": "p2-142",
+   "topic": "diverse",
+   "prompt": "Hva er det vanligste elementet i universet?",
+   "answer": "Hydrogen",
+   "wrong": [
+    "Helium",
+    "Oksygen",
+    "Karbon"
+   ],
+   "note": "Hydrogen utgjør rundt tre fjerdedeler av massen."
+  },
+  {
+   "id": "p2-143",
+   "topic": "diverse",
+   "prompt": "Hva kalles et dyr som spiser både planter og kjøtt?",
+   "answer": "Altetende",
+   "wrong": [
+    "Planteetende",
+    "Kjøttetende",
+    "Insektetende"
+   ],
+   "note": "Mennesker er altetende."
+  },
+  {
+   "id": "p2-144",
+   "topic": "diverse",
+   "prompt": "Hvilken måned har 28 dager i vanlige år?",
+   "answer": "Februar",
+   "wrong": [
+    "April",
+    "Juni",
+    "November"
+   ],
+   "note": "I skuddår har februar 29 dager."
+  }
+ ],
+ "mic": [
+  {
+   "title": "Dancing Queen",
+   "artist": "ABBA",
+   "year": 1976,
+   "genre": "Pop",
+   "tags": [
+    "Allsang"
+   ]
+  },
+  {
+   "title": "Mamma Mia",
+   "artist": "ABBA",
+   "year": 1975,
+   "genre": "Pop",
+   "tags": [
+    "Allsang"
+   ]
+  },
+  {
+   "title": "Waterloo",
+   "artist": "ABBA",
+   "year": 1974,
+   "genre": "Pop",
+   "tags": [
+    "Allsang"
+   ]
+  },
+  {
+   "title": "Sweet Caroline",
+   "artist": "Neil Diamond",
+   "year": 1969,
+   "genre": "Pop",
+   "tags": [
+    "Allsang"
+   ]
+  },
+  {
+   "title": "Livin' on a Prayer",
+   "artist": "Bon Jovi",
+   "year": 1986,
+   "genre": "Rock",
+   "tags": [
+    "Allsang"
+   ]
+  },
+  {
+   "title": "Don't Stop Believin'",
+   "artist": "Journey",
+   "year": 1981,
+   "genre": "Rock",
+   "tags": [
+    "Allsang"
+   ]
+  },
+  {
+   "title": "Bohemian Rhapsody",
+   "artist": "Queen",
+   "year": 1975,
+   "genre": "Rock",
+   "tags": [
+    "Allsang"
+   ]
+  },
+  {
+   "title": "Don't Stop Me Now",
+   "artist": "Queen",
+   "year": 1979,
+   "genre": "Rock"
+  },
+  {
+   "title": "We Will Rock You",
+   "artist": "Queen",
+   "year": 1977,
+   "genre": "Rock",
+   "tags": [
+    "Allsang"
+   ]
+  },
+  {
+   "title": "I Will Survive",
+   "artist": "Gloria Gaynor",
+   "year": 1978,
+   "genre": "Disco & soul",
+   "tags": [
+    "Allsang"
+   ]
+  },
+  {
+   "title": "Girls Just Want to Have Fun",
+   "artist": "Cyndi Lauper",
+   "year": 1983,
+   "genre": "Pop",
+   "tags": [
+    "Allsang"
+   ]
+  },
+  {
+   "title": "Wannabe",
+   "artist": "Spice Girls",
+   "year": 1996,
+   "genre": "Pop"
+  },
+  {
+   "title": "I Want It That Way",
+   "artist": "Backstreet Boys",
+   "year": 1999,
+   "genre": "Pop"
+  },
+  {
+   "title": "Wonderwall",
+   "artist": "Oasis",
+   "year": 1995,
+   "genre": "Rock",
+   "tags": [
+    "Allsang"
+   ]
+  },
+  {
+   "title": "Don't Look Back in Anger",
+   "artist": "Oasis",
+   "year": 1996,
+   "genre": "Rock",
+   "tags": [
+    "Allsang"
+   ]
+  },
+  {
+   "title": "Mr. Brightside",
+   "artist": "The Killers",
+   "year": 2003,
+   "genre": "Rock",
+   "tags": [
+    "Allsang"
+   ]
+  },
+  {
+   "title": "Take Me Home, Country Roads",
+   "artist": "John Denver",
+   "year": 1971,
+   "genre": "Country & folk",
+   "tags": [
+    "Allsang"
+   ]
+  },
+  {
+   "title": "Hey Jude",
+   "artist": "The Beatles",
+   "year": 1968,
+   "genre": "Rock",
+   "tags": [
+    "Allsang",
+    "Ballade"
+   ]
+  },
+  {
+   "title": "Let It Be",
+   "artist": "The Beatles",
+   "year": 1970,
+   "genre": "Rock",
+   "tags": [
+    "Ballade"
+   ]
+  },
+  {
+   "title": "Twist and Shout",
+   "artist": "The Beatles",
+   "year": 1963,
+   "genre": "Rock",
+   "tags": [
+    "Allsang"
+   ]
+  },
+  {
+   "title": "Yellow",
+   "artist": "Coldplay",
+   "year": 2000,
+   "genre": "Rock",
+   "tags": [
+    "Ballade"
+   ]
+  },
+  {
+   "title": "Perfect",
+   "artist": "Ed Sheeran",
+   "year": 2017,
+   "genre": "Pop",
+   "tags": [
+    "Ballade"
+   ]
+  },
+  {
+   "title": "Shape of You",
+   "artist": "Ed Sheeran",
+   "year": 2017,
+   "genre": "Pop"
+  },
+  {
+   "title": "Hallelujah",
+   "artist": "Leonard Cohen",
+   "year": 1984,
+   "genre": "Country & folk",
+   "tags": [
+    "Ballade"
+   ]
+  },
+  {
+   "title": "Stand by Me",
+   "artist": "Ben E. King",
+   "year": 1961,
+   "genre": "Disco & soul",
+   "tags": [
+    "Ballade",
+    "Allsang"
+   ]
+  },
+  {
+   "title": "Sweet Home Alabama",
+   "artist": "Lynyrd Skynyrd",
+   "year": 1974,
+   "genre": "Rock",
+   "tags": [
+    "Allsang"
+   ]
+  },
+  {
+   "title": "Summer of '69",
+   "artist": "Bryan Adams",
+   "year": 1985,
+   "genre": "Rock",
+   "tags": [
+    "Allsang"
+   ]
+  },
+  {
+   "title": "Happy",
+   "artist": "Pharrell Williams",
+   "year": 2013,
+   "genre": "Disco & soul"
+  },
+  {
+   "title": "Uptown Funk",
+   "artist": "Bruno Mars",
+   "year": 2014,
+   "genre": "Disco & soul"
+  },
+  {
+   "title": "Just the Way You Are",
+   "artist": "Bruno Mars",
+   "year": 2010,
+   "genre": "Pop",
+   "tags": [
+    "Ballade"
+   ]
+  },
+  {
+   "title": "Three Little Birds",
+   "artist": "Bob Marley",
+   "year": 1977,
+   "genre": "Reggae",
+   "tags": [
+    "Allsang"
+   ]
+  },
+  {
+   "title": "No Woman, No Cry",
+   "artist": "Bob Marley",
+   "year": 1974,
+   "genre": "Reggae",
+   "tags": [
+    "Ballade"
+   ]
+  },
+  {
+   "title": "Knockin' on Heaven's Door",
+   "artist": "Bob Dylan",
+   "year": 1973,
+   "genre": "Country & folk",
+   "tags": [
+    "Ballade"
+   ]
+  },
+  {
+   "title": "My Way",
+   "artist": "Frank Sinatra",
+   "year": 1969,
+   "genre": "Jazz & swing",
+   "tags": [
+    "Ballade"
+   ]
+  },
+  {
+   "title": "Fly Me to the Moon",
+   "artist": "Frank Sinatra",
+   "year": 1964,
+   "genre": "Jazz & swing"
+  },
+  {
+   "title": "Sex Bomb",
+   "artist": "Tom Jones",
+   "year": 1999,
+   "genre": "Pop"
+  },
+  {
+   "title": "Delilah",
+   "artist": "Tom Jones",
+   "year": 1968,
+   "genre": "Pop",
+   "tags": [
+    "Allsang"
+   ]
+  },
+  {
+   "title": "Proud Mary",
+   "artist": "Tina Turner",
+   "year": 1971,
+   "genre": "Disco & soul"
+  },
+  {
+   "title": "Africa",
+   "artist": "Toto",
+   "year": 1982,
+   "genre": "Rock",
+   "tags": [
+    "Allsang"
+   ]
+  },
+  {
+   "title": "Footloose",
+   "artist": "Kenny Loggins",
+   "year": 1984,
+   "genre": "Pop"
+  },
+  {
+   "title": "Y.M.C.A.",
+   "artist": "Village People",
+   "year": 1978,
+   "genre": "Disco & soul",
+   "tags": [
+    "Allsang"
+   ]
+  },
+  {
+   "title": "Fairytale",
+   "artist": "Alexander Rybak",
+   "year": 2009,
+   "genre": "Pop"
+  },
+  {
+   "title": "Ring of Fire",
+   "artist": "Johnny Cash",
+   "year": 1963,
+   "genre": "Country & folk"
+  },
+  {
+   "title": "Jolene",
+   "artist": "Dolly Parton",
+   "year": 1973,
+   "genre": "Country & folk"
+  },
+  {
+   "title": "9 to 5",
+   "artist": "Dolly Parton",
+   "year": 1980,
+   "genre": "Country & folk"
+  },
+  {
+   "title": "Torn",
+   "artist": "Natalie Imbruglia",
+   "year": 1997,
+   "genre": "Pop"
+  },
+  {
+   "title": "Oh, Pretty Woman",
+   "artist": "Roy Orbison",
+   "year": 1964,
+   "genre": "Rock"
+  },
+  {
+   "title": "Hit the Road Jack",
+   "artist": "Ray Charles",
+   "year": 1961,
+   "genre": "Disco & soul"
+  },
+  {
+   "title": "Can't Take My Eyes Off You",
+   "artist": "Frankie Valli",
+   "year": 1967,
+   "genre": "Disco & soul",
+   "tags": [
+    "Allsang"
+   ]
+  },
+  {
+   "title": "Come On Eileen",
+   "artist": "Dexys Midnight Runners",
+   "year": 1982,
+   "genre": "Pop",
+   "tags": [
+    "Allsang"
+   ]
+  },
+  {
+   "title": "Eye of the Tiger",
+   "artist": "Survivor",
+   "year": 1982,
+   "genre": "Rock"
+  },
+  {
+   "title": "Don't Worry, Be Happy",
+   "artist": "Bobby McFerrin",
+   "year": 1988,
+   "genre": "Pop"
+  },
+  {
+   "title": "What a Wonderful World",
+   "artist": "Louis Armstrong",
+   "year": 1967,
+   "genre": "Jazz & swing",
+   "tags": [
+    "Ballade"
+   ]
+  },
+  {
+   "title": "Brown Eyed Girl",
+   "artist": "Van Morrison",
+   "year": 1967,
+   "genre": "Rock",
+   "tags": [
+    "Allsang"
+   ]
+  },
+  {
+   "title": "Daydream Believer",
+   "artist": "The Monkees",
+   "year": 1967,
+   "genre": "Pop",
+   "tags": [
+    "Allsang"
+   ]
+  },
+  {
+   "title": "Lola",
+   "artist": "The Kinks",
+   "year": 1970,
+   "genre": "Rock"
+  }
+ ]
+}
