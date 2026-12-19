@@ -1,0 +1,22 @@
+[
+  {
+    "id": "x-film",
+    "label": "Film",
+    "hint": "Kjente filmer og skuespillere",
+    "description": "Kjente spillefilmer, regissører, skuespillere og Oscar-vinnere"
+  },
+  {
+    "id": "x-jul",
+    "label": "Julequiz",
+    "hint": "Tradisjoner og julesanger",
+    "description": "Julefeiring, julefilmer, juleskikker og julesanger",
+    "from": "12-01",
+    "to": "01-02"
+  },
+  {
+    "id": "x-mat",
+    "label": "Mat og drikke",
+    "hint": "Retter, råvarer og verdenskjøkken",
+    "description": "Mat, drikke, råvarer og kjente retter fra hele verden"
+  }
+]

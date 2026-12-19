@@ -11,6 +11,8 @@ const N_FACTS = Number(process.env.N_FACTS || 40);
 const N_TRACKS = Number(process.env.N_TRACKS || 40);
 const N_BINGO = Number(process.env.N_BINGO || 15);
 const N_MIC = Number(process.env.N_MIC || 10);
+const N_CAT = Number(process.env.N_CAT || 30);
+const THEMES_FILE = process.env.THEMES_FILE || "themes.json";
 if (!KEY) throw new Error("ANTHROPIC_API_KEY mangler");
 
 const norm = (s) => String(s).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
@@ -126,6 +128,105 @@ mic = mic.filter((m) => m.title && m.artist && Number.isInteger(m.year) && m.gen
   return true;
 }).map((m) => ({ ...m, tags: Array.isArray(m.tags) ? m.tags : [] })).slice(0, N_MIC);
 pack.mic.push(...mic);
+
+// ---------- Egne kategorier (themes.json) ----------
+// Hver kategori i themes.json får egne spørsmål. Appen viser dem automatisk under Runder.
+const LANGS = ["en", "sv", "da", "de", "es", "fr", "pt", "pl", "uk", "ar", "so", "zh", "hi"];
+let themes = [];
+try {
+  themes = JSON.parse(readFileSync(THEMES_FILE, "utf8"));
+} catch {
+  console.log(`Fant ingen ${THEMES_FILE}, hopper over egne kategorier.`);
+}
+if (Array.isArray(themes) && themes.length) {
+  pack.categories = Array.isArray(pack.categories) ? pack.categories : [];
+  let catAdded = 0;
+  for (const th of themes) {
+    if (!th || !/^x-[a-z0-9-]{1,40}$/.test(th.id || "") || !th.label) {
+      console.warn("Hopper over ugyldig tema:", th && th.id);
+      continue;
+    }
+    let cat = pack.categories.find((c) => c.id === th.id);
+    if (!cat) {
+      cat = { id: th.id, label: th.label, hint: th.hint || "", questions: [] };
+      pack.categories.push(cat);
+    }
+    cat.label = th.label;
+    cat.hint = th.hint || "";
+    if (th.from && th.to) { cat.from = th.from; cat.to = th.to; } else { delete cat.from; delete cat.to; }
+    if (!cat.i18n || !Object.keys(cat.i18n).length) {
+      const tr = await claude(
+        "Du oversetter korte tekster fra norsk til andre språk for en quiz-app. Svar bare med JSON: {\"en\":[\"tekst1\",\"tekst2\"], \"sv\":[...], ...} med samme rekkefølge som input.",
+        JSON.stringify({ tekster: [cat.label, cat.hint || cat.label], sprak: LANGS }),
+      );
+      cat.i18n = {};
+      for (const code of LANGS) {
+        if (Array.isArray(tr[code]) && tr[code].length >= 2) cat.i18n[code] = { [cat.label]: String(tr[code][0]), ...(cat.hint ? { [cat.hint]: String(tr[code][1]) } : {}) };
+      }
+    }
+    const seen = new Set(cat.questions.map((q) => norm(q.prompt)));
+    const out = await claude(
+      "Du skriver flervalgsspørsmål til en pub-quiz på norsk (bokmål). Hvert spørsmål har ett riktig svar og tre troverdige, men tydelig gale svar. " +
+        "Bruk bare fakta som er sikre og ikke endrer seg. Korte spørsmål, korte svar. Lett til middels vanskelighet, for et bredt publikum. " +
+        'Svar bare med en JSON-liste: [{"prompt":"","answer":"","wrong":["","",""],"note":"én kort forklaring"}]',
+      JSON.stringify({ oppgave: `Skriv ${N_CAT + 4} nye spørsmål`, tema: `${cat.label}. ${th.description || cat.hint || ""}`.trim(), ikke_gjenta: cat.questions.map((q) => q.prompt).slice(-150) }),
+    );
+    let fresh = out.filter(
+      (q) => q && q.prompt && q.answer && Array.isArray(q.wrong) && q.wrong.length === 3 && new Set([q.answer, ...q.wrong].map(norm)).size === 4,
+    ).filter((q) => {
+      const k = norm(q.prompt);
+      if (seen.has(k)) return false;
+      seen.add(k);
+      return true;
+    });
+    fresh.forEach((q, i) => (q.id = `${today.replaceAll("-", "")}-${i + 1}`));
+    if (fresh.length) {
+      const verdict = await claude(
+        "Du er faktasjekker for en quiz. Sjekk hvert spørsmål mot pålitelige kilder på nettet. Behold bare spørsmål der det oppgitte svaret er riktig, entydig og " +
+          "de tre andre svarene er klart gale. Fjern alt du er usikker på. Svar bare med JSON: {\"behold\":[\"id\",...]}",
+        JSON.stringify(fresh.map(({ id, prompt, answer, wrong }) => ({ id, prompt, answer, wrong }))),
+        { web: true },
+      );
+      const keep = new Set(verdict.behold || []);
+      fresh = fresh.filter((q) => keep.has(q.id)).slice(0, N_CAT);
+    }
+    cat.questions.push(...fresh.map((q) => ({ id: q.id, prompt: q.prompt, answer: q.answer, wrong: q.wrong, note: q.note || "" })));
+    catAdded += fresh.length;
+    console.log(`Kategori ${cat.id}: +${fresh.length} spørsmål (totalt ${cat.questions.length})`);
+  }
+}
+
+// ---------- Oversett spørsmål i egne kategorier til alle språk ----------
+if (Array.isArray(pack.categories)) {
+  const MAX_TR = Number(process.env.N_TRANSLATE || 90);
+  const todo = [];
+  for (const cat of pack.categories) for (const q of cat.questions) if (!q.tr || LANGS.some((l) => !q.tr[l])) todo.push(q);
+  let done = 0;
+  for (let i = 0; i < Math.min(todo.length, MAX_TR); i += 6) {
+    const batch = todo.slice(i, i + 6);
+    try {
+      const out = await claude(
+        "Du oversetter quiz-spørsmål fra norsk til andre språk. Behold betydningen, egennavn og tall. Svar bare med JSON: " +
+          '{"0":{"en":{"p":"spørsmål","a":"riktig svar","w":["galt1","galt2","galt3"],"n":"forklaring"},"sv":{...}, ...}, "1":{...}} der nøkkelen er spørsmålets nummer. ' +
+          "De fire svarene må være ulike. Rekkefølgen på w må følge originalen.",
+        JSON.stringify({ sprak: LANGS, sporsmal: batch.map((q, k) => ({ nr: String(k), p: q.prompt, a: q.answer, w: q.wrong, n: q.note || "" })) }),
+      );
+      batch.forEach((q, k) => {
+        const r = out[String(k)];
+        if (!r) return;
+        q.tr = q.tr || {};
+        for (const l of LANGS) {
+          const v = r[l];
+          if (v && v.p && v.a && Array.isArray(v.w) && v.w.length === 3 && new Set([v.a, ...v.w].map(norm)).size === 4) q.tr[l] = { p: String(v.p), a: String(v.a), w: v.w.map(String), n: String(v.n || "") };
+        }
+        done++;
+      });
+    } catch (e) {
+      console.warn("Oversettelse feilet for en gruppe:", e.message);
+    }
+  }
+  console.log(`Oversatte ${done} spørsmål (${Math.max(0, todo.length - done)} gjenstår til neste kjøring)`);
+}
 
 pack.updated = today;
 writeFileSync(FILE, JSON.stringify(pack, null, 1) + "\n");
