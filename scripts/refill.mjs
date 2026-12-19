@@ -20,14 +20,21 @@ const pack = JSON.parse(readFileSync(FILE, "utf8"));
 const today = new Date().toISOString().slice(0, 10);
 
 async function claude(system, user, { web = false } = {}) {
-  for (let attempt = 1; attempt <= 3; attempt++) {
+  for (let attempt = 1; attempt <= 4; attempt++) {
     const body = { model: MODEL, max_tokens: 16000, system, messages: [{ role: "user", content: user }] };
     if (web) body.tools = [{ type: "web_search_20250305", name: "web_search", max_uses: 8 }];
-    const res = await fetch(`${BASE}/v1/messages`, {
+    let res;
+    try {
+      res = await fetch(`${BASE}/v1/messages`, {
       method: "POST",
+      signal: AbortSignal.timeout(240000),
       headers: { "content-type": "application/json", "x-api-key": KEY, "anthropic-version": "2023-06-01" },
       body: JSON.stringify(body),
-    });
+      });
+    } catch (e) {
+      console.warn(`Forsøk ${attempt}: ${e.message}`);
+      continue;
+    }
     if (res.ok) {
       const j = await res.json();
       const text = (j.content || []).filter((c) => c.type === "text").map((c) => c.text).join("\n");
@@ -38,8 +45,8 @@ async function claude(system, user, { web = false } = {}) {
         return JSON.parse(text.slice(o, p + 1));
       } catch {}
     } else if (res.status === 401) throw new Error("API-nøkkelen ble avvist");
-    console.warn(`Forsøk ${attempt} feilet, prøver igjen`);
-    await new Promise((r) => setTimeout(r, 3000 * attempt));
+    console.warn(`Forsøk ${attempt} feilet (status ${res.status}), prøver igjen`);
+    await new Promise((r) => setTimeout(r, (res.status === 429 || res.status >= 500 ? 30000 : 3000) * attempt));
   }
   throw new Error("Fikk ikke brukbart svar fra Claude");
 }
