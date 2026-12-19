@@ -145,7 +145,7 @@ try {
 } catch {
   console.log(`Fant ingen ${THEMES_FILE}, hopper over egne kategorier.`);
 }
-if (Array.isArray(themes) && themes.length) {
+if (Array.isArray(themes) && themes.length && N_CAT > 0) {
   pack.categories = Array.isArray(pack.categories) ? pack.categories : [];
   let catAdded = 0;
   for (const th of themes) {

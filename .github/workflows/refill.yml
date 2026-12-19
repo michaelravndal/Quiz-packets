@@ -20,7 +20,8 @@ jobs:
           N_TRACKS: "100"
           N_BINGO: "30"
           N_MIC: "20"
-          N_CAT: "30"
+          N_CAT: "0"
+          N_TRANSLATE: "0"
       - name: Lagre endringer
         run: |
           git config user.name "refill-bot"
