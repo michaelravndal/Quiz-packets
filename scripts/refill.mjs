@@ -19,7 +19,10 @@ const norm = (s) => String(s).toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").tri
 const pack = JSON.parse(readFileSync(FILE, "utf8"));
 const today = new Date().toISOString().slice(0, 10);
 
+const T0 = Date.now();
+const since = () => Math.round((Date.now() - T0) / 1000);
 async function claude(system, user, { web = false } = {}) {
+  console.log(`[${since()}s] kall${web ? " (nettsøk)" : ""}: ${system.slice(0, 50)}`);
   for (let attempt = 1; attempt <= 4; attempt++) {
     const body = { model: MODEL, max_tokens: 16000, system, messages: [{ role: "user", content: user }] };
     if (web) body.tools = [{ type: "web_search_20250305", name: "web_search", max_uses: 8 }];
@@ -37,6 +40,7 @@ async function claude(system, user, { web = false } = {}) {
     }
     if (res.ok) {
       const j = await res.json();
+      console.log(`[${since()}s] svar ok`);
       const text = (j.content || []).filter((c) => c.type === "text").map((c) => c.text).join("\n");
       const a = text.indexOf("["), b = text.lastIndexOf("]");
       const o = text.indexOf("{"), p = text.lastIndexOf("}");
