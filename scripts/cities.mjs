@@ -105,6 +105,10 @@ if (manual && /^[\p{L}][\p{L} .'’-]{1,40}$/u.test(manual) && !existsSync(`citi
 const issues = manual ? [] : (await gh("/issues?state=open&per_page=50")) || [];
 for (const issue of issues) {
   if (issue.pull_request) continue;
+  // Bare eierens egne bestillinger, eller de eieren har merket «godkjent», lager ny by.
+  const owner = (REPO || "").split("/")[0];
+  const approved = issue.user?.login === owner || (issue.labels || []).some((l) => (l.name || l) === "godkjent");
+  if (!approved) continue;
   if (process.env.ISSUE_NUMBER && String(issue.number) !== process.env.ISSUE_NUMBER) continue;
   if (created >= MAX_NEW) break;
   const m = /^By:\s*([\p{L}][\p{L} .'’-]{1,40})$/u.exec((issue.title || "").trim());

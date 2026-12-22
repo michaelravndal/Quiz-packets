@@ -20,7 +20,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   cities:
-    if: github.event_name != 'issues' || contains(github.event.issue.labels.*.name, 'city') || startsWith(github.event.issue.title, 'By:')
+    if: github.event_name != 'issues' || (startsWith(github.event.issue.title, 'By:') && (github.event.issue.user.login == github.repository_owner || contains(github.event.issue.labels.*.name, 'godkjent')))
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
