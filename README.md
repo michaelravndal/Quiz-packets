@@ -28,5 +28,7 @@ Appen finner byen brukeren er i første gang Lokalt velges, og henter `cities/<b
   legger filen i `cities/` og lukker bestillingen. Maks 3 nye byer per kjøring.
 - Den 2. hver måned legges 12 nye spørsmål til i hver byspakke. Appen henter dem igjen etter høyst 14 dager,
   eller med «Hent nytt påfyll».
+- Brukere uten GitHub trykker «Be om spørsmål for <by>», som åpner e-post til adressen i `cities/_config.json`
+  (bytt `requestEmail` der, uten ny app). Når du godkjenner: Actions → Byspakker → Run workflow, skriv inn byen.
 - Du kan også lage en by selv: legg en fil `cities/<by>.json` med `{"version":1,"facts":[{"id","topic":"lokalt","place":"By","prompt","answer","wrong":[3],"note"}]}`.
 - Bestillinger kommer fra åpne brukere. Vil du begrense API-bruken, senk `MAX_NEW` i `cities.yml`.

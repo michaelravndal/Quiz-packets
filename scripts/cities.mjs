@@ -92,7 +92,17 @@ async function makeFacts(city, country, have, want) {
 
 // ---------- 1. Bestillinger ----------
 let created = 0;
-const issues = (await gh("/issues?state=open&per_page=50")) || [];
+// Manuell bestilling (e-postforespørsel godkjent av eier): CITY og COUNTRY fra workflow_dispatch.
+const manual = (process.env.CITY || "").trim();
+if (manual && /^[\p{L}][\p{L} .'’-]{1,40}$/u.test(manual) && !existsSync(`cities/${slug(manual)}.json`)) {
+  const facts = await makeFacts(manual, process.env.COUNTRY || "ukjent", [], FIRST);
+  if (facts.length >= 5) {
+    writeFileSync(`cities/${slug(manual)}.json`, JSON.stringify({ version: 1, updated: today, facts }, null, 1));
+    console.log(`Ny by (manuelt): ${manual}, ${facts.length} spørsmål`);
+    created++;
+  } else console.warn(`For få trygge spørsmål for ${manual}`);
+}
+const issues = manual ? [] : (await gh("/issues?state=open&per_page=50")) || [];
 for (const issue of issues) {
   if (issue.pull_request) continue;
   if (process.env.ISSUE_NUMBER && String(issue.number) !== process.env.ISSUE_NUMBER) continue;
@@ -121,7 +131,7 @@ for (const issue of issues) {
 }
 
 // ---------- 2. Månedlig påfyll ----------
-if (process.env.SKIP_REFILL !== "1") {
+if (process.env.SKIP_REFILL !== "1" && !manual) {
   for (const name of readdirSync("cities").filter((n) => n.endsWith(".json"))) {
     const file = `cities/${name}`;
     const pack = JSON.parse(readFileSync(file, "utf8"));

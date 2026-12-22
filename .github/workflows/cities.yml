@@ -4,7 +4,14 @@ on:
     types: [opened, labeled]
   schedule:
     - cron: "43 5 2 * *" # den 2. hver måned, etter vanlig påfyll
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      city:
+        description: "Ny by å lage pakke for (tomt = bare månedlig påfyll)"
+        required: false
+      country:
+        description: "Land (valgfritt)"
+        required: false
 permissions:
   contents: write
   issues: write
@@ -25,6 +32,8 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CITY: ${{ github.event.inputs.city }}
+          COUNTRY: ${{ github.event.inputs.country }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
           SKIP_REFILL: ${{ github.event_name == 'issues' && '1' || '0' }}
           MAX_NEW: "3"
