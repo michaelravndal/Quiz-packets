@@ -1,0 +1,318 @@
+{
+ "version": 1,
+ "updated": "2026-12-22",
+ "facts": [
+  {
+   "id": "c-sandnes-20261222-01",
+   "topic": "lokalt",
+   "place": "Sandnes",
+   "prompt": "Hvilket fylke ligger Sandnes i?",
+   "answer": "Rogaland",
+   "wrong": [
+    "Vestland",
+    "Agder",
+    "Telemark"
+   ],
+   "note": "Sandnes ligger i Rogaland, rett sør for Stavanger."
+  },
+  {
+   "id": "c-sandnes-20261222-02",
+   "topic": "lokalt",
+   "place": "Sandnes",
+   "prompt": "Ved hvilken fjord ligger Sandnes sentrum?",
+   "answer": "Gandsfjorden",
+   "wrong": [
+    "Sognefjorden",
+    "Hardangerfjorden",
+    "Trondheimsfjorden"
+   ],
+   "note": "Sandnes ligger innerst i Gandsfjorden."
+  },
+  {
+   "id": "c-sandnes-20261222-03",
+   "topic": "lokalt",
+   "place": "Sandnes",
+   "prompt": "Hvilket kallenavn bruker Sandnes om seg selv?",
+   "answer": "Sykkelbyen",
+   "wrong": [
+    "Strikkebyen",
+    "Fjordperlen",
+    "Sjøfartsbyen"
+   ],
+   "note": "Sandnes profilerer seg som «Sykkelbyen»."
+  },
+  {
+   "id": "c-sandnes-20261222-04",
+   "topic": "lokalt",
+   "place": "Sandnes",
+   "prompt": "Hvilken større by ligger rett ved Sandnes og vokser sammen med den?",
+   "answer": "Stavanger",
+   "wrong": [
+    "Haugesund",
+    "Egersund",
+    "Kristiansand"
+   ],
+   "note": "Sandnes og Stavanger henger tett sammen i storbyområdet Nord-Jæren."
+  },
+  {
+   "id": "c-sandnes-20261222-05",
+   "topic": "lokalt",
+   "place": "Sandnes",
+   "prompt": "Hvilken fotballklubb hører hjemme i Sandnes?",
+   "answer": "Sandnes Ulf",
+   "wrong": [
+    "Viking FK",
+    "Bryne FK",
+    "Egersunds IK"
+   ],
+   "note": "Sandnes Ulf er byens hovedklubb i fotball."
+  },
+  {
+   "id": "c-sandnes-20261222-06",
+   "topic": "lokalt",
+   "place": "Sandnes",
+   "prompt": "I hvilket år ble Sandnes Ulf stiftet?",
+   "answer": "1911",
+   "wrong": [
+    "1894",
+    "1936",
+    "1958"
+   ],
+   "note": "Sandnes Ulf ble stiftet i 1911."
+  },
+  {
+   "id": "c-sandnes-20261222-07",
+   "topic": "lokalt",
+   "place": "Sandnes",
+   "prompt": "Hvilket kjent norsk garnmerke har sin opprinnelse i Sandnes?",
+   "answer": "Sandnes Garn",
+   "wrong": [
+    "Dale Garn",
+    "Rauma Garn",
+    "Hillesvåg Garn"
+   ],
+   "note": "Sandnes Garn vokste ut av ullvareindustrien i Sandnes."
+  },
+  {
+   "id": "c-sandnes-20261222-08",
+   "topic": "lokalt",
+   "place": "Sandnes",
+   "prompt": "Hvilket kjent norsk serviseprodusent holder til i Figgjo i Sandnes?",
+   "answer": "Figgjo",
+   "wrong": [
+    "Porsgrund Porselen",
+    "Egersund Fayancefabrik",
+    "Hadeland Glassverk"
+   ],
+   "note": "Figgjo er både et sted i Sandnes og navnet på det kjente servisemerket."
+  },
+  {
+   "id": "c-sandnes-20261222-09",
+   "topic": "lokalt",
+   "place": "Sandnes",
+   "prompt": "Hva slags attraksjon er Vitenfabrikken i Sandnes?",
+   "answer": "Et vitensenter",
+   "wrong": [
+    "Et sjøfartsmuseum",
+    "Et kunstgalleri",
+    "En dyrepark"
+   ],
+   "note": "Vitenfabrikken er et vitensenter der man kan prøve og eksperimentere selv."
+  },
+  {
+   "id": "c-sandnes-20261222-10",
+   "topic": "lokalt",
+   "place": "Sandnes",
+   "prompt": "Hva heter den lange handlegata og gågata i Sandnes sentrum?",
+   "answer": "Langgata",
+   "wrong": [
+    "Storgata",
+    "Kirkegata",
+    "Strandgata"
+   ],
+   "note": "Langgata er hovedgata i Sandnes sentrum."
+  },
+  {
+   "id": "c-sandnes-20261222-11",
+   "topic": "lokalt",
+   "place": "Sandnes",
+   "prompt": "I hvilket år ble Sandnes egen kommune og by, utskilt fra Høyland?",
+   "answer": "1860",
+   "wrong": [
+    "1814",
+    "1905",
+    "1965"
+   ],
+   "note": "Sandnes ble skilt ut fra Høyland 1. januar 1860."
+  },
+  {
+   "id": "c-sandnes-20261222-12",
+   "topic": "lokalt",
+   "place": "Sandnes",
+   "prompt": "Fra hvilken kommune ble Sandnes skilt ut i 1860?",
+   "answer": "Høyland",
+   "wrong": [
+    "Strand",
+    "Sola",
+    "Hetland"
+   ],
+   "note": "Høyland var den opprinnelige kommunen rundt Sandnes."
+  },
+  {
+   "id": "c-sandnes-20261222-13",
+   "topic": "lokalt",
+   "place": "Sandnes",
+   "prompt": "Hvilken tidligere kommune ble slått sammen med Sandnes i 2020?",
+   "answer": "Forsand",
+   "wrong": [
+    "Sola",
+    "Gjesdal",
+    "Randaberg"
+   ],
+   "note": "Forsand ble en del av Sandnes kommune 1. januar 2020."
+  },
+  {
+   "id": "c-sandnes-20261222-14",
+   "topic": "lokalt",
+   "place": "Sandnes",
+   "prompt": "Hvilken kjent steinblokk som sitter fast mellom to fjellvegger ligger i Sandnes kommune?",
+   "answer": "Kjeragbolten",
+   "wrong": [
+    "Trolltunga",
+    "Besseggen",
+    "Romsdalshorn"
+   ],
+   "note": "Kjerag ligger i den tidligere Forsand-delen, som nå er Sandnes."
+  },
+  {
+   "id": "c-sandnes-20261222-15",
+   "topic": "lokalt",
+   "place": "Sandnes",
+   "prompt": "Hvilken kjent fjord har sin indre del i Sandnes kommune?",
+   "answer": "Lysefjorden",
+   "wrong": [
+    "Geirangerfjorden",
+    "Nærøyfjorden",
+    "Hardangerfjorden"
+   ],
+   "note": "Innerst i Lysefjorden ligger Lysebotn, som nå er en del av Sandnes."
+  },
+  {
+   "id": "c-sandnes-20261222-16",
+   "topic": "lokalt",
+   "place": "Sandnes",
+   "prompt": "Omtrent hvor lang er Lysefjorden?",
+   "answer": "Ca. 42 km",
+   "wrong": [
+    "Ca. 15 km",
+    "Ca. 70 km",
+    "Ca. 120 km"
+   ],
+   "note": "Lysefjorden er omtrent 42 kilometer lang."
+  },
+  {
+   "id": "c-sandnes-20261222-17",
+   "topic": "lokalt",
+   "place": "Sandnes",
+   "prompt": "Hva heter jernbanestrekningen som går fra Stavanger via Sandnes til Egersund?",
+   "answer": "Jærbanen",
+   "wrong": [
+    "Bergensbanen",
+    "Rørosbanen",
+    "Ofotbanen"
+   ],
+   "note": "Jærbanen er en del av Sørlandsbanen og åpnet i 1878."
+  },
+  {
+   "id": "c-sandnes-20261222-18",
+   "topic": "lokalt",
+   "place": "Sandnes",
+   "prompt": "Hvilket distrikt regnes Sandnes som en del av?",
+   "answer": "Jæren",
+   "wrong": [
+    "Haugalandet",
+    "Dalane",
+    "Sunnhordland"
+   ],
+   "note": "Sandnes ligger på Nord-Jæren."
+  },
+  {
+   "id": "c-sandnes-20261222-19",
+   "topic": "lokalt",
+   "place": "Sandnes",
+   "prompt": "Hva kalles storbyområdet som Sandnes er en del av sammen med Stavanger, Sola og Randaberg?",
+   "answer": "Nord-Jæren",
+   "wrong": [
+    "Sør-Jæren",
+    "Ryfylke",
+    "Dalane"
+   ],
+   "note": "Nord-Jæren er det tettbygde området rundt Stavanger og Sandnes."
+  },
+  {
+   "id": "c-sandnes-20261222-20",
+   "topic": "lokalt",
+   "place": "Sandnes",
+   "prompt": "Hva heter det store nærings- og handelsområdet som ligger mellom Sandnes og Stavanger?",
+   "answer": "Forus",
+   "wrong": [
+    "Gausel",
+    "Tananger",
+    "Sørbø"
+   ],
+   "note": "Forus ligger delvis i Sandnes og delvis i Stavanger."
+  },
+  {
+   "id": "c-sandnes-20261222-22",
+   "topic": "lokalt",
+   "place": "Sandnes",
+   "prompt": "Hvilket av disse stedene er en bydel eller et område i Sandnes?",
+   "answer": "Ganddal",
+   "wrong": [
+    "Madla",
+    "Hinna",
+    "Tasta"
+   ],
+   "note": "Madla, Hinna og Tasta ligger i Stavanger."
+  },
+  {
+   "id": "c-sandnes-20261222-23",
+   "topic": "lokalt",
+   "place": "Sandnes",
+   "prompt": "Hvilket av disse tettstedene ligger ved Gandsfjorden og er en del av Sandnes?",
+   "answer": "Hommersåk",
+   "wrong": [
+    "Tananger",
+    "Vikevåg",
+    "Ølen"
+   ],
+   "note": "Hommersåk er et tettsted i Sandnes kommune ved Gandsfjorden."
+  },
+  {
+   "id": "c-sandnes-20261222-24",
+   "topic": "lokalt",
+   "place": "Sandnes",
+   "prompt": "Hvilken landsdel ligger Sandnes i?",
+   "answer": "Vestlandet",
+   "wrong": [
+    "Sørlandet",
+    "Østlandet",
+    "Trøndelag"
+   ],
+   "note": "Rogaland, og dermed Sandnes, hører til Vestlandet."
+  },
+  {
+   "id": "c-sandnes-20261222-25",
+   "topic": "lokalt",
+   "place": "Sandnes",
+   "prompt": "Hva heter det store kjøpesenteret i Sandnes sentrum?",
+   "answer": "Kvadrat",
+   "wrong": [
+    "Triangel",
+    "Sirkelen",
+    "Rektangelet"
+   ],
+   "note": "Kvadrat er et av de største kjøpesentrene i Rogaland."
+  }
+ ]
+}
