@@ -1,0 +1,84 @@
+{
+ "version": 1,
+ "updated": "2026-12-22",
+ "facts": [
+  {
+   "id": "c-lillehammer-ol",
+   "topic": "lokalt",
+   "place": "Lillehammer",
+   "prompt": "Hvilket år ble vinter-OL arrangert på Lillehammer?",
+   "answer": "1994",
+   "wrong": [
+    "1988",
+    "1992",
+    "1998"
+   ],
+   "note": "Lillehammer var vertsby for OL i 1994."
+  },
+  {
+   "id": "c-lillehammer-maihaugen",
+   "topic": "lokalt",
+   "place": "Lillehammer",
+   "prompt": "Hva heter det store friluftsmuseet på Lillehammer?",
+   "answer": "Maihaugen",
+   "wrong": [
+    "Bygdøy",
+    "Norsk Folkemuseum",
+    "Hjemmeværn"
+   ],
+   "note": "Maihaugen ble grunnlagt av Anders Sandvig."
+  },
+  {
+   "id": "c-lillehammer-birkebeiner",
+   "topic": "lokalt",
+   "place": "Lillehammer",
+   "prompt": "Hva heter skirennet som ender på Lillehammer?",
+   "answer": "Birkebeinerrennet",
+   "wrong": [
+    "Vasaloppet",
+    "Holmenkollrennet",
+    "Femundløpet"
+   ],
+   "note": "Rennet går fra Rena til Lillehammer."
+  },
+  {
+   "id": "c-lillehammer-hunderfossen",
+   "topic": "lokalt",
+   "place": "Lillehammer",
+   "prompt": "Hva heter familieparken like nord for Lillehammer?",
+   "answer": "Hunderfossen",
+   "wrong": [
+    "Dyreparken",
+    "Tusenfryd",
+    "Kongeparken"
+   ],
+   "note": "Hunderfossen familiepark ligger ved Gudbrandsdalslågen."
+  },
+  {
+   "id": "c-lillehammer-bjerkebaek",
+   "topic": "lokalt",
+   "place": "Lillehammer",
+   "prompt": "Hvilken nobelprisvinner i litteratur bodde på Bjerkebæk på Lillehammer?",
+   "answer": "Sigrid Undset",
+   "wrong": [
+    "Knut Hamsun",
+    "Bjørnstjerne Bjørnson",
+    "Henrik Ibsen"
+   ],
+   "note": "Sigrid Undset fikk nobelprisen i 1928."
+  },
+  {
+   "id": "c-lillehammer-mjosa",
+   "topic": "lokalt",
+   "place": "Lillehammer",
+   "prompt": "Hvilken innsjø ligger Lillehammer ved?",
+   "answer": "Mjøsa",
+   "wrong": [
+    "Femunden",
+    "Randsfjorden",
+    "Tyrifjorden"
+   ],
+   "note": "Lillehammer ligger ved nordenden av Mjøsa."
+  }
+ ]
+}

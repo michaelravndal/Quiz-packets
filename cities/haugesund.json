@@ -1,0 +1,84 @@
+{
+ "version": 1,
+ "updated": "2026-12-22",
+ "facts": [
+  {
+   "id": "c-haugesund-sild",
+   "topic": "lokalt",
+   "place": "Haugesund",
+   "prompt": "Hvilken fisk skapte rikdom i Haugesund på 1800-tallet?",
+   "answer": "Sild",
+   "wrong": [
+    "Torsk",
+    "Laks",
+    "Makrell"
+   ],
+   "note": "Haugesund var sentrum for sildefisket."
+  },
+  {
+   "id": "c-haugesund-karmsund",
+   "topic": "lokalt",
+   "place": "Haugesund",
+   "prompt": "Hva heter sundet utenfor Haugesund?",
+   "answer": "Karmsundet",
+   "wrong": [
+    "Skagerrak",
+    "Boknafjorden",
+    "Hardangerfjorden"
+   ],
+   "note": "Karmsundet skiller Karmøy fra fastlandet."
+  },
+  {
+   "id": "c-haugesund-film",
+   "topic": "lokalt",
+   "place": "Haugesund",
+   "prompt": "Hva slags festival arrangeres hvert år i Haugesund?",
+   "answer": "Filmfestival",
+   "wrong": [
+    "Rockefestival",
+    "Matfestival",
+    "Teaterfestival"
+   ],
+   "note": "Den norske filmfestivalen arrangeres i Haugesund."
+  },
+  {
+   "id": "c-haugesund-haraldshaugen",
+   "topic": "lokalt",
+   "place": "Haugesund",
+   "prompt": "Hvilken norsk konge skal være gravlagt under Haraldshaugen?",
+   "answer": "Harald Hårfagre",
+   "wrong": [
+    "Olav Tryggvason",
+    "Håkon den gode",
+    "Olav den hellige"
+   ],
+   "note": "Haraldshaugen står ved Karmsundet."
+  },
+  {
+   "id": "c-haugesund-fotball",
+   "topic": "lokalt",
+   "place": "Haugesund",
+   "prompt": "Hva heter fotballklubben fra Haugesund?",
+   "answer": "FK Haugesund",
+   "wrong": [
+    "Viking",
+    "Brann",
+    "Start"
+   ],
+   "note": "Klubben kalles også Haugesund."
+  },
+  {
+   "id": "c-haugesund-fylke",
+   "topic": "lokalt",
+   "place": "Haugesund",
+   "prompt": "Hvilket fylke ligger Haugesund i?",
+   "answer": "Rogaland",
+   "wrong": [
+    "Vestland",
+    "Agder",
+    "Møre og Romsdal"
+   ],
+   "note": "Haugesund ligger i nord i Rogaland."
+  }
+ ]
+}

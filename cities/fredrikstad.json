@@ -1,0 +1,84 @@
+{
+ "version": 1,
+ "updated": "2026-12-22",
+ "facts": [
+  {
+   "id": "c-fredrikstad-gamlebyen",
+   "topic": "lokalt",
+   "place": "Fredrikstad",
+   "prompt": "Hva er Gamlebyen i Fredrikstad kjent for?",
+   "answer": "Nordens best bevarte festningsby",
+   "wrong": [
+    "Norges eldste kirke",
+    "Et vikingmarked",
+    "Norges eldste torg"
+   ],
+   "note": "Gamlebyen er omgitt av voller og grøfter."
+  },
+  {
+   "id": "c-fredrikstad-glomma",
+   "topic": "lokalt",
+   "place": "Fredrikstad",
+   "prompt": "Hvilken elv munner ut ved Fredrikstad?",
+   "answer": "Glomma",
+   "wrong": [
+    "Drammenselva",
+    "Numedalslågen",
+    "Otra"
+   ],
+   "note": "Glomma er Norges lengste elv."
+  },
+  {
+   "id": "c-fredrikstad-grunnlagt",
+   "topic": "lokalt",
+   "place": "Fredrikstad",
+   "prompt": "Hvilket år ble Fredrikstad grunnlagt?",
+   "answer": "1567",
+   "wrong": [
+    "1624",
+    "1814",
+    "1380"
+   ],
+   "note": "Frederik 2. grunnla byen i 1567."
+  },
+  {
+   "id": "c-fredrikstad-kongsten",
+   "topic": "lokalt",
+   "place": "Fredrikstad",
+   "prompt": "Hva heter festningen på en høyde like ved Fredrikstad?",
+   "answer": "Kongsten fort",
+   "wrong": [
+    "Akershus festning",
+    "Fredriksten",
+    "Oscarsborg"
+   ],
+   "note": "Kongsten fort ligger på Kongstenhøyden."
+  },
+  {
+   "id": "c-fredrikstad-hvaler",
+   "topic": "lokalt",
+   "place": "Fredrikstad",
+   "prompt": "Hvilken øygruppe ligger rett ved Fredrikstad?",
+   "answer": "Hvaler",
+   "wrong": [
+    "Færder",
+    "Lofoten",
+    "Vesterålen"
+   ],
+   "note": "Hvaler ligger ytterst i Oslofjorden."
+  },
+  {
+   "id": "c-fredrikstad-fotball",
+   "topic": "lokalt",
+   "place": "Fredrikstad",
+   "prompt": "Hva heter fotballklubben fra Fredrikstad?",
+   "answer": "Fredrikstad FFK",
+   "wrong": [
+    "Sarpsborg 08",
+    "Moss",
+    "Skeid"
+   ],
+   "note": "Klubben spiller på Fredrikstad stadion."
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "version": 1,
+ "updated": "2026-12-22",
+ "facts": [
+  {
+   "id": "c-molde-roser",
+   "topic": "lokalt",
+   "place": "Molde",
+   "prompt": "Hva kalles Molde på grunn av hagene sine?",
+   "answer": "Rosebyen",
+   "wrong": [
+    "Parkbyen",
+    "Hagebyen",
+    "Blomsterbyen"
+   ],
+   "note": "Molde kalles Rosebyen."
+  },
+  {
+   "id": "c-molde-jazz",
+   "topic": "lokalt",
+   "place": "Molde",
+   "prompt": "Hva er Moldejazz?",
+   "answer": "En jazzfestival",
+   "wrong": [
+    "En kunstutstilling",
+    "Et skirenn",
+    "Et teaterstykke"
+   ],
+   "note": "Moldejazz startet i 1961."
+  },
+  {
+   "id": "c-molde-panorama",
+   "topic": "lokalt",
+   "place": "Molde",
+   "prompt": "Hva er Moldepanoramaet kjent for?",
+   "answer": "Utsikt mot rundt 222 fjelltopper",
+   "wrong": [
+    "Verdens lengste bro",
+    "En gammel borg",
+    "En stor foss"
+   ],
+   "note": "Fra Varden ser du mange fjelltopper over Romsdalsfjorden."
+  },
+  {
+   "id": "c-molde-fotball",
+   "topic": "lokalt",
+   "place": "Molde",
+   "prompt": "Hva heter fotballklubben fra Molde?",
+   "answer": "Molde FK",
+   "wrong": [
+    "Aalesund",
+    "Kristiansund",
+    "Rosenborg"
+   ],
+   "note": "Molde spiller på Aker stadion."
+  },
+  {
+   "id": "c-molde-solskjaer",
+   "topic": "lokalt",
+   "place": "Molde",
+   "prompt": "Hvilken kjent norsk fotballspiller og trener har spilt for Molde?",
+   "answer": "Ole Gunnar Solskjær",
+   "wrong": [
+    "Erling Haaland",
+    "Martin Ødegaard",
+    "John Carew"
+   ],
+   "note": "Solskjær var spiller og senere trener i Molde."
+  },
+  {
+   "id": "c-molde-fylke",
+   "topic": "lokalt",
+   "place": "Molde",
+   "prompt": "Hvilket fylke ligger Molde i?",
+   "answer": "Møre og Romsdal",
+   "wrong": [
+    "Trøndelag",
+    "Vestland",
+    "Nordland"
+   ],
+   "note": "Molde er administrasjonssenter i Møre og Romsdal."
+  }
+ ]
+}

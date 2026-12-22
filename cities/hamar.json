@@ -1,0 +1,84 @@
+{
+ "version": 1,
+ "updated": "2026-12-22",
+ "facts": [
+  {
+   "id": "c-hamar-skip",
+   "topic": "lokalt",
+   "place": "Hamar",
+   "prompt": "Hva heter skøytehallen i Hamar som er formet som et oppned vikingskip?",
+   "answer": "Vikingskipet",
+   "wrong": [
+    "Hamar Olympiahall",
+    "Mjøshallen",
+    "Skøytepaleet"
+   ],
+   "note": "Vikingskipet ble bygget til vinter-OL i 1994."
+  },
+  {
+   "id": "c-hamar-mjosa",
+   "topic": "lokalt",
+   "place": "Hamar",
+   "prompt": "Hva heter Norges største innsjø, som Hamar ligger ved?",
+   "answer": "Mjøsa",
+   "wrong": [
+    "Femunden",
+    "Tyrifjorden",
+    "Randsfjorden"
+   ],
+   "note": "Mjøsa er Norges største innsjø."
+  },
+  {
+   "id": "c-hamar-jernbane",
+   "topic": "lokalt",
+   "place": "Hamar",
+   "prompt": "Hvilket museum i Hamar viser norsk jernbanehistorie?",
+   "answer": "Norsk Jernbanemuseum",
+   "wrong": [
+    "Norsk Teknisk Museum",
+    "Sporveismuseet",
+    "Trafikkmuseet"
+   ],
+   "note": "Jernbanemuseet ligger ved Strandsonen i Hamar."
+  },
+  {
+   "id": "c-hamar-skibladner",
+   "topic": "lokalt",
+   "place": "Hamar",
+   "prompt": "Hva heter hjuldamperen som går på Mjøsa?",
+   "answer": "Skibladner",
+   "wrong": [
+    "Kong Oscar",
+    "Hamarbåten",
+    "Mjøsvikingen"
+   ],
+   "note": "Skibladner er verdens eldste hjuldamper i rute."
+  },
+  {
+   "id": "c-hamar-ol",
+   "topic": "lokalt",
+   "place": "Hamar",
+   "prompt": "Hvilket år var Hamar vertsby for skøyteløpene i vinter-OL?",
+   "answer": "1994",
+   "wrong": [
+    "1988",
+    "1998",
+    "1992"
+   ],
+   "note": "OL på Lillehammer i 1994 hadde skøyter i Hamar."
+  },
+  {
+   "id": "c-hamar-dom",
+   "topic": "lokalt",
+   "place": "Hamar",
+   "prompt": "Hva er bygget over ruinene av middelalderdomkirken i Hamar?",
+   "answer": "En glasskonstruksjon",
+   "wrong": [
+    "Et teltak",
+    "Et tretak",
+    "En steinhvelving"
+   ],
+   "note": "Ruinene er beskyttet av en stor glasshall."
+  }
+ ]
+}

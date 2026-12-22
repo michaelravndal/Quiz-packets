@@ -1,0 +1,84 @@
+{
+ "version": 1,
+ "updated": "2026-12-22",
+ "facts": [
+  {
+   "id": "c-tonsberg-eldst",
+   "topic": "lokalt",
+   "place": "Tønsberg",
+   "prompt": "Hva regnes Tønsberg ofte som i Norge?",
+   "answer": "Landets eldste by",
+   "wrong": [
+    "Landets nordligste by",
+    "Landets minste by",
+    "Landets største havn"
+   ],
+   "note": "Tønsberg regnes tradisjonelt som grunnlagt i 871."
+  },
+  {
+   "id": "c-tonsberg-slottsfjell",
+   "topic": "lokalt",
+   "place": "Tønsberg",
+   "prompt": "Hva heter høyden i Tønsberg med ruiner etter middelalderborgen?",
+   "answer": "Slottsfjellet",
+   "wrong": [
+    "Tønsberghaugen",
+    "Kongsfjellet",
+    "Borgåsen"
+   ],
+   "note": "Slottsfjellet har blant annet Tønsberg tårn."
+  },
+  {
+   "id": "c-tonsberg-oseberg",
+   "topic": "lokalt",
+   "place": "Tønsberg",
+   "prompt": "Hvilket vikingskip ble funnet i en haug nær Tønsberg i 1904?",
+   "answer": "Osebergskipet",
+   "wrong": [
+    "Gokstadskipet",
+    "Tuneskipet",
+    "Skuldelevskipet"
+   ],
+   "note": "Osebergskipet ble gravd ut ved Slagen utenfor Tønsberg."
+  },
+  {
+   "id": "c-tonsberg-hval",
+   "topic": "lokalt",
+   "place": "Tønsberg",
+   "prompt": "Hvilken næring var Tønsberg tidlig kjent for?",
+   "answer": "Hvalfangst",
+   "wrong": [
+    "Gruvedrift",
+    "Bilindustri",
+    "Tekstilindustri"
+   ],
+   "note": "Mange hvalfangerselskaper holdt til i Tønsberg."
+  },
+  {
+   "id": "c-tonsberg-fylke",
+   "topic": "lokalt",
+   "place": "Tønsberg",
+   "prompt": "Hvilket fylke ligger Tønsberg i?",
+   "answer": "Vestfold",
+   "wrong": [
+    "Telemark",
+    "Østfold",
+    "Buskerud"
+   ],
+   "note": "Tønsberg er en av byene i Vestfold."
+  },
+  {
+   "id": "c-tonsberg-fjord",
+   "topic": "lokalt",
+   "place": "Tønsberg",
+   "prompt": "Ved hvilken fjord ligger Tønsberg?",
+   "answer": "Oslofjorden",
+   "wrong": [
+    "Trondheimsfjorden",
+    "Hardangerfjorden",
+    "Sognefjorden"
+   ],
+   "note": "Tønsberg ligger i den ytre delen av Oslofjorden."
+  }
+ ]
+}

@@ -19,3 +19,14 @@ og oversetter navnet til 13 språk. Appen viser kategoriene under Runder etter a
 - `from` og `to` (valgfritt, «MM-DD») gjør kategorien sesongbasert, for eksempel jul.
 - Legg til et nytt tema: skriv det inn i themes.json og kjør «Fyll på bank» manuelt under Actions.
 - Fjerne et tema: slett det fra themes.json og fjern kategorien fra bank-pack.json.
+
+## Byer og lokale spørsmål (cities/)
+Appen finner byen brukeren er i første gang Lokalt velges, og henter `cities/<by>.json` herfra.
+- Finnes ikke pakken, viser appen knappen «Be om spørsmål for <by>». Den åpner en ferdig utfylt bestilling
+  («By: Hamar») i Issues her.
+- Workflowen **Byspakker** (`.github/workflows/cities.yml`) lager pakken med Claude, faktasjekker med nettsøk,
+  legger filen i `cities/` og lukker bestillingen. Maks 3 nye byer per kjøring.
+- Den 2. hver måned legges 12 nye spørsmål til i hver byspakke. Appen henter dem igjen etter høyst 14 dager,
+  eller med «Hent nytt påfyll».
+- Du kan også lage en by selv: legg en fil `cities/<by>.json` med `{"version":1,"facts":[{"id","topic":"lokalt","place":"By","prompt","answer","wrong":[3],"note"}]}`.
+- Bestillinger kommer fra åpne brukere. Vil du begrense API-bruken, senk `MAX_NEW` i `cities.yml`.

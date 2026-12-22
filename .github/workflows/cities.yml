@@ -1,0 +1,38 @@
+name: Byspakker
+on:
+  issues:
+    types: [opened, labeled]
+  schedule:
+    - cron: "43 5 2 * *" # den 2. hver måned, etter vanlig påfyll
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: cities
+  cancel-in-progress: false
+jobs:
+  cities:
+    if: github.event_name != 'issues' || contains(github.event.issue.labels.*.name, 'city') || startsWith(github.event.issue.title, 'By:')
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/cities.mjs
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          SKIP_REFILL: ${{ github.event_name == 'issues' && '1' || '0' }}
+          MAX_NEW: "3"
+          N_CITY: "12"
+          N_FIRST: "24"
+      - name: Lagre endringer
+        run: |
+          git config user.name "refill-bot"
+          git config user.email "refill-bot@users.noreply.github.com"
+          git add cities
+          git diff --cached --quiet || (git commit -m "Byspakker" && git pull --rebase -q && git push)
